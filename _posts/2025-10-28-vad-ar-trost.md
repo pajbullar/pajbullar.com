@@ -2,7 +2,7 @@
 layout: post
 title: "Vad är tröst?"
 date: 2025-10-28
-shelf: fardigt
+shelf: utkast-fragment
 ---
 
 Jag har en vän till mig som vet om att han är väldigt ensam. Han håller god och frekvent kontakt med mig, och även med andra till och från. Han har många vänner och är väldigt omtyckt och samtidigt är han den ensammaste personen jag känner. Jag har genom åren tagit det på mig att hjälpa honom navigera ensamheten och har därför med min vänligaste och mest sympatiska röst berättat för honom att det han känner inte är sant. *Du är ju inte ensam, inte egentligen.* Jag antar jag ville att han skulle börja tro på min berättelse mer än på hans egen eftersom det uppenbart var fel på hans. Åtminstone var den alldeles för deppig för min smak, och kanske även motsägelsefull emellanåt. Men aldrig ville han tro på det jag sa, och det kändes inte bra alls för mig. Jag som ville vara den där snälla trygga personen – och när han inte köpte mina tröstande, bra ord lät han mig inte vara den personen jag så väldigt gärna ville vara. Vad självcentrerat av honom. Och så frustrerande för mig.

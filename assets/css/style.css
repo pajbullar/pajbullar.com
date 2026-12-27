@@ -193,7 +193,7 @@ footer { border-top:2px dotted rgba(23,58,94,.55); }
 :root { --rosa:#a34a5e; --rosa-ljus:#e8a7b8; }
 .tagline { font-size:.95rem; }
 h1, h2 { color:var(--text); }
-.sajttitel a { color:var(--rosa-ljus); }
+.sajttitel a { color:var(--cream); }
 .bank-papper li::before { background:rgba(247,234,208,.75); }
 .hylla-etikett { border-color:#173a5e; color:#173a5e; background:#f3d492; }
 .mane { fill:var(--cream); }
@@ -236,4 +236,10 @@ h1, h2 { color:var(--text); }
 .verktygsrad svg {
   filter:url(#skiss) drop-shadow(1px 1px 0 rgba(0,0,0,.45));
   stroke-width:1.8;
+}
+
+/* Rosa endast på kategorirubriken */
+h1.kategorirubrik { color:var(--rosa); }
+@media (prefers-color-scheme: dark) {
+  h1.kategorirubrik { color:var(--rosa-ljus); }
 }

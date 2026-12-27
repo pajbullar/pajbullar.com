@@ -2,7 +2,7 @@
 layout: post
 title: "Horace Engdahls jultal vid cyklopernas uppesittarkväll 2025-12-23"
 date: 2025-12-24
-shelf: fardigt
+shelf: utkast-fragment
 ---
 
 Bror, syster. Låt mig läsa ett budskap till dig. Julen, som den allmänt firas i vårt land, är för jävlig. Den skaver, tröttar, skapar split. Den orsakar grava matsmältningsproblem, utlöser familjegräl och drar med sig ohyggliga kostnader.   

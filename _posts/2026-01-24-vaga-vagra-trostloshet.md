@@ -2,7 +2,7 @@
 layout: post
 title: "lösa tankar om längtan och kärlek"
 date: 2026-01-24
-shelf: fardigt
+shelf: utkast-fragment
 ---
 
 Psalm 23  
