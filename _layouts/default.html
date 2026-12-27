@@ -9,16 +9,40 @@
 </head>
 <body>
   <header class="sidhuvud">
-    <p class="sajttitel"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
-    <p class="tagline">{{ site.tagline }}</p>
-    <nav>
-      <a href="{{ '/' | relative_url }}">Verkstaden</a>
-      <a href="{{ '/berattelser/' | relative_url }}">Berättelser</a>
-      <a href="{{ '/utkast-fragment/' | relative_url }}">Utkast &amp; fragment</a>
-      <a href="{{ '/anteckningar/' | relative_url }}">Anteckningar</a>
-      <a href="{{ '/fardigt/' | relative_url }}">Färdigt</a>
-      <a href="{{ '/om-verkstaden/' | relative_url }}">Om verkstaden</a>
+    <div class="sidhuvud-inner">
+      <svg class="mane" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 1 0 10.5 10.5z"/></svg>
+      <p class="sajttitel"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+      <p class="tagline">{{ site.tagline }}</p>
+    </div>
+    <nav class="verktygsrad" aria-label="Verkstadens hyllor">
+      <a href="{{ '/' | relative_url }}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4l6 6M11 3l7 3-3 4-7-3zM12 10L4 18l2 2 8-8"/></svg>
+        <span>Verkstaden</span>
+      </a>
+      <a href="{{ '/berattelser/' | relative_url }}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1.5 6-1.5 8 .5 2-2 5-2 8-.5v13c-3-1.5-6-1.5-8 .5-2-2-5-2-8-.5zM12 5.5v13"/></svg>
+        <span>Berättelser</span>
+      </a>
+      <a href="{{ '/utkast-fragment/' | relative_url }}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19zM14.5 6.5l3 3"/></svg>
+        <span>Utkast &amp; fragment</span>
+      </a>
+      <a href="{{ '/anteckningar/' | relative_url }}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h5"/></svg>
+        <span>Anteckningar</span>
+      </a>
+      <a href="{{ '/fardigt/' | relative_url }}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 6a6 6 0 0 1 6 6c0 2-1 3-2 4H8c-1-1-2-2-2-4a6 6 0 0 1 6-6zM9 20h6M10 23h4"/></svg>
+        <span>Färdigt</span>
+      </a>
+      <a href="{{ '/om-verkstaden/' | relative_url }}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="14" r="4.5"/><path d="M11.5 10.5L20 2M16 6l3 3M13.5 8.5l2.5 2.5"/></svg>
+        <span>Om verkstaden</span>
+      </a>
     </nav>
+    <svg class="vagor" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 36 Q75 4 150 24 T300 24 T450 24 T600 24 T750 24 T900 24 T1050 24 T1200 24 V36 Z"/>
+    </svg>
   </header>
   <main>
     {% if page.title %}<h1>{{ page.title }}</h1>{% endif %}
