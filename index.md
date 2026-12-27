@@ -17,7 +17,7 @@ Så här är det organiserat:
 * **Anteckningar** — personer, platser, research och idéer
 * **Färdigt** — det som är klart att läsa från början till slut
 
-Nån ska få höra dom. Det här är platsen där de blir till.
+Platsen jag mina idéer bor på.
 
 Senast uppdaterad: 26 december 2026
 

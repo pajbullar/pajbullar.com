@@ -192,22 +192,22 @@ footer { border-top:2px dotted rgba(23,58,94,.55); }
 /* --- Gammelrosa accent + mindre slogan --- */
 :root { --rosa:#a34a5e; --rosa-ljus:#e8a7b8; }
 .tagline { font-size:.95rem; }
-h1, h2 { color:var(--rosa); }
-.sajttitel a { color:var(--cream); }
-.bank-papper li::before { background:rgba(232,167,184,.65); }
-.hylla-etikett { border-color:var(--rosa); color:var(--rosa); background:rgba(232,167,184,.28); }
-.mane { fill:var(--rosa-ljus); }
+h1, h2 { color:var(--text); }
+.sajttitel a { color:var(--rosa-ljus); }
+.bank-papper li::before { background:rgba(247,234,208,.75); }
+.hylla-etikett { border-color:#173a5e; color:#173a5e; background:#f3d492; }
+.mane { fill:var(--cream); }
 @media (prefers-color-scheme: dark) {
-  h1, h2 { color:var(--rosa-ljus); }
-  .hylla-etikett { color:var(--rosa-ljus); border-color:var(--rosa-ljus); background:rgba(163,74,94,.30); }
+  h1, h2 { color:var(--text); }
+  .hylla-etikett { color:#f0c978; border-color:#f0c978; background:#0d1b2e; }
 }
 
 /* --- Kommentarer --- */
 .kommentarer {
   margin-top:3rem; padding:1.2rem 1.2rem 1.4rem;
-  background:var(--papper); border:1.5px solid var(--rosa);
+  background:var(--papper); border:1.5px solid #173a5e;
   border-radius:4px 16px 5px 14px/14px 5px 16px 4px;
-  box-shadow:3px 4px 0 rgba(163,74,94,.35);
+  box-shadow:3px 4px 0 rgba(23,58,94,.35);
 }
 .kommentarer h2 { margin-top:.2rem; }
 .kommentar-formular { display:grid; gap:1rem; }
@@ -219,15 +219,21 @@ h1, h2 { color:var(--rosa); }
   padding:.55rem .7rem; width:100%;
 }
 .kommentar-formular input:focus, .kommentar-formular textarea:focus {
-  outline:2px dashed var(--rosa); outline-offset:2px;
+  outline:2px dashed #173a5e; outline-offset:2px;
 }
 .kommentar-formular button {
   font:inherit; justify-self:start; cursor:pointer;
-  background:var(--rosa); color:#fdf6e3; border:1.5px solid #7c3547;
+  background:#173a5e; color:#fdf6e3; border:1.5px solid #0d1b2e;
   border-radius:255px 14px 225px 14px/14px 225px 14px 255px;
   padding:.5rem 1.3rem; transform:rotate(-.5deg);
 }
 .kommentar-formular button:hover { transform:rotate(.4deg) translateY(1px); }
 .honungsburk { position:absolute; left:-9999px; width:1px; height:1px; }
-.kommentar-tack { display:none; color:var(--rosa); font-style:italic; }
+.kommentar-tack { display:none; color:#173a5e; font-style:italic; }
 .kommentar-tack:target { display:block; }
+
+/* Verktygsikoner: handskissade linjer */
+.verktygsrad svg {
+  filter:url(#skiss) drop-shadow(1px 1px 0 rgba(0,0,0,.45));
+  stroke-width:1.8;
+}
