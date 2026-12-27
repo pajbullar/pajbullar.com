@@ -243,3 +243,11 @@ h1.kategorirubrik { color:var(--rosa); }
 @media (prefers-color-scheme: dark) {
   h1.kategorirubrik { color:var(--rosa-ljus); }
 }
+
+/* Hela pappret på bänken är klickbart */
+.bank-papper li { cursor:pointer; transition:transform .15s ease, box-shadow .15s ease; }
+.bank-papper li a::after { content:""; position:absolute; inset:0; }
+.bank-papper li:hover { box-shadow:0 6px 14px rgba(50,35,10,.35); }
+.bank-papper li:nth-child(odd):hover  { transform:rotate(-.2deg) translateY(-2px); }
+.bank-papper li:nth-child(even):hover { transform:rotate(.2deg) translateY(-2px); }
+.bank-papper li:focus-within { outline:2px dashed #173a5e; outline-offset:3px; }
