@@ -3,4 +3,32 @@ layout: default
 ---
 <p class="datum">{{ page.date | date: "%Y-%m-%d" }}</p>
 {{ content }}
+
+<section class="kommentarer" aria-label="Kommentera">
+  <h2>Kommentera</h2>
+  <p>Berätta vad som fastnade, vad som skavde, eller var du ville läsa vidare.
+  Kommentaren skickas till mig — ange din mejladress och signaturen du skriver
+  under, så kan jag följa upp. Mejladressen visas inte på sajten.</p>
+  <form class="kommentar-formular" action="https://formsubmit.co/edlundlowe@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="Kommentar på pajbullar.com: {{ page.title }}">
+    <input type="hidden" name="inlagg" value="{{ page.title }} ({{ site.url }}{{ page.url }})">
+    <input type="hidden" name="_next" value="{{ site.url }}{{ page.url }}#tack">
+    <input type="text" name="_honey" class="honungsburk" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>
+      Signatur
+      <input type="text" name="signatur" required autocomplete="nickname" placeholder="Namnet du skriver under">
+    </label>
+    <label>
+      Mejladdress
+      <input type="email" name="email" required autocomplete="email" placeholder="du@exempel.se">
+    </label>
+    <label>
+      Kommentar
+      <textarea name="kommentar" rows="5" required placeholder="Vad fastnade? Vad skavde?"></textarea>
+    </label>
+    <button type="submit">Skicka kommentaren</button>
+  </form>
+  <p class="kommentar-tack" id="tack">Tack! Kommentaren är på väg till verkstaden.</p>
+</section>
+
 <p class="tillbaka"><a href="{{ '/' | relative_url }}">← Tillbaka till verkstaden</a></p>

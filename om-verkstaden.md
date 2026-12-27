@@ -4,6 +4,4 @@ title: Om verkstaden
 permalink: /om-verkstaden/
 ---
 
-Det här är Lowes skriverier — en organiserad verkstad för berättelser under arbete.
-
-Läs gärna, och kommentera gärna. Mest hjälpsamt är det när du berättar vad som fastnade, vad som skavde, och var du ville läsa vidare.
+Här samlar jag texter, projekt och idéer som jag vill dela med mig av eller helt enkelt bara komma ihåg. Läs och kommentera gärna.
