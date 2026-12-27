@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Våga vägra tröstlöshet"
+title: "lösa tankar om längtan och kärlek"
 date: 2026-01-24
 shelf: fardigt
 ---
