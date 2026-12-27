@@ -25,3 +25,7 @@ footer { border-top:1px solid var(--line); color:var(--muted); font-size:.95rem;
   :root { --text:#e8e2d6; --muted:#a89d8a; --accent:#d99a5b; --bg:#1d1a16; --line:#3d362c; }
   blockquote { color:#cfc6b4; }
 }
+img { max-width:100%; height:auto; }
+figure { margin:2rem 0; }
+figure img { display:block; border:1px solid var(--line); }
+figcaption { color:var(--muted); font-size:.95rem; margin-top:.4rem; }
