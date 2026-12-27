@@ -2,10 +2,10 @@
    Stilistisk inspiration: svartvita tuschillustrationer med stjärnor,
    måne, prickar och vågornament. */
 :root {
-  --text:#26221d; --muted:#7a7264; --accent:#8a4f24;
-  --bg:#faf7f1; --papper:#fffdf7; --line:#e3d9c8;
-  --black:#14120f; --cream:#f5eedd;
-  --tra:#a9743f; --tra-mork:#7c5027; --tra-ljus:#c08d52;
+  --text:#141a24; --muted:#5d5340; --accent:#173a5e;
+  --bg:#e9b558; --papper:#fdf6e3; --line:#c99b4a;
+  --black:#0d1b2e; --cream:#f7ead0;
+  --tra:#b57a2e; --tra-mork:#173a5e; --tra-ljus:#d99a3d;
 }
 * { box-sizing:border-box; }
 body {
@@ -14,9 +14,11 @@ body {
   font-size:1.125rem; line-height:1.65;
   background-color:var(--bg);
   background-image:
-    linear-gradient(rgba(90,110,140,.055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(90,110,140,.055) 1px, transparent 1px);
-  background-size:28px 28px;
+    linear-gradient(rgba(23,58,94,.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23,58,94,.09) 1px, transparent 1px),
+    radial-gradient(circle, rgba(120,75,20,.16) .7px, transparent 1.3px),
+    radial-gradient(circle, rgba(255,244,214,.35) .8px, transparent 1.4px);
+  background-size:28px 28px, 28px 28px, 9px 11px, 13px 7px;
 }
 main, footer { max-width:44rem; margin:0 auto; padding:0 1.25rem; }
 main { padding-top:1.5rem; padding-bottom:2.5rem; }
@@ -41,7 +43,7 @@ main { padding-top:1.5rem; padding-bottom:2.5rem; }
 }
 .sajttitel { font-size:2rem; margin:0; letter-spacing:.01em; }
 .sajttitel a { color:var(--cream); text-decoration:none; }
-.tagline { color:#d8cbb0; font-style:italic; margin:.15rem 0 .6rem; }
+.tagline { color:#f0c978; font-style:italic; margin:.15rem 0 .6rem; }
 .vagor { display:block; width:100%; height:26px; }
 .vagor path { fill:var(--bg); }
 
@@ -105,7 +107,7 @@ footer {
 }
 .bank-papper { list-style:none; margin:0; padding:0; display:grid; gap:.85rem; }
 .bank-papper li {
-  background:var(--papper); border:1px solid #e8dfca; border-radius:2px;
+  background:var(--papper); border:1.5px solid #173a5e; border-radius:2px;
   padding:.8rem 1rem .7rem; box-shadow:0 3px 8px rgba(50,35,10,.25);
 }
 .bank-papper li:nth-child(odd)  { transform:rotate(-.7deg); }
@@ -118,8 +120,8 @@ footer {
 }
 .hylla-etikett {
   font-size:.8rem; letter-spacing:.06em; text-transform:uppercase;
-  border:1px solid var(--tra); color:var(--tra-mork);
-  border-radius:999px; padding:.05rem .55rem; background:#f7ecd9;
+  border:1px solid var(--tra); color:#173a5e;
+  border-radius:999px; padding:.05rem .55rem; background:#f3d492;
 }
 .bank-ben {
   display:flex; justify-content:space-between; padding:0 1.6rem;
@@ -136,13 +138,53 @@ footer {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text:#e8e2d6; --muted:#a89d8a; --accent:#d99a5b;
-    --bg:#1d1a16; --papper:#29241d; --line:#3d362c;
+    --text:#f2e7cf; --muted:#c9b48c; --accent:#f0c978;
+    --bg:#0d1b2e; --papper:#16283f; --line:#33506f;
   }
   body { background-image:
     linear-gradient(rgba(180,190,215,.05) 1px, transparent 1px),
     linear-gradient(90deg, rgba(180,190,215,.05) 1px, transparent 1px); }
   blockquote { color:#cfc6b4; }
-  .bank-papper li { border-color:#453b2c; }
-  .hylla-etikett { background:#33291b; color:#e0b57e; }
+  .bank-papper li { border-color:#f0c978; }
+  .hylla-etikett { background:#0d1b2e; color:#f0c978; }
 }
+
+/* --- Handritade detaljer: ojämna linjer, tejp, stygn --- */
+h1, h2 { text-decoration: underline wavy rgba(23,58,94,.45) 1.5px; text-underline-offset: .18em; }
+.verktygsrad a {
+  border:1.5px solid rgba(247,234,208,.65);
+  border-radius:255px 14px 225px 14px/14px 225px 14px 255px;
+}
+.verktygsrad a:nth-child(even) { transform:rotate(.5deg); }
+.verktygsrad a:nth-child(odd)  { transform:rotate(-.4deg); }
+.verktygsrad svg { stroke-linecap:round; filter:drop-shadow(1px 1px 0 rgba(0,0,0,.45)); }
+.bank-yta {
+  border:2px solid #0d1b2e;
+  border-radius:14px 4px 16px 5px/5px 16px 4px 14px;
+  background:
+    repeating-linear-gradient(90deg, rgba(13,27,46,.18) 0 2px, transparent 2px 92px),
+    repeating-linear-gradient(0deg, rgba(255,240,200,.07) 0 3px, transparent 3px 7px),
+    linear-gradient(180deg, var(--tra-ljus), var(--tra) 55%, #96590f);
+}
+.bank-papper li {
+  position:relative;
+  border-radius:3px 14px 4px 12px/12px 4px 14px 3px;
+}
+.bank-papper li::before {
+  content:""; position:absolute; top:-.55rem; left:50%;
+  width:4.2rem; height:1.05rem; transform:translateX(-50%) rotate(-2deg);
+  background:rgba(247,234,208,.75);
+  border-left:1px dashed rgba(23,58,94,.5);
+  border-right:1px dashed rgba(23,58,94,.5);
+  box-shadow:0 1px 3px rgba(50,35,10,.25);
+}
+.bank-papper li:nth-child(even)::before { transform:translateX(-50%) rotate(2.5deg); }
+.hylla-etikett { border:1.5px dashed #173a5e; transform:rotate(-1deg); }
+.textlista li { border-bottom:1.5px dotted rgba(23,58,94,.55); }
+figure img {
+  border:2px solid #0d1b2e;
+  border-radius:4px 14px 5px 12px/12px 5px 14px 4px;
+  box-shadow:3px 4px 0 rgba(13,27,46,.35);
+}
+blockquote { border-left:3px dashed #173a5e; }
+footer { border-top:2px dotted rgba(23,58,94,.55); }
