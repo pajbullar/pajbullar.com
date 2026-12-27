@@ -1,0 +1,27 @@
+:root { --text:#26221d; --muted:#7a7264; --accent:#9a5b2e; --bg:#faf7f1; --line:#e3d9c8; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text);
+  font-family: Georgia, "Times New Roman", serif; font-size:1.125rem; line-height:1.65; }
+.sidhuvud, main, footer { max-width:42rem; margin:0 auto; padding:0 1.25rem; }
+.sidhuvud { padding-top:2.5rem; border-bottom:1px solid var(--line); padding-bottom:1rem; }
+.sajttitel { font-size:1.6rem; margin:0; }
+.sajttitel a { color:var(--text); text-decoration:none; }
+.tagline { color:var(--muted); font-style:italic; margin:.15rem 0 1rem; }
+nav { display:flex; flex-wrap:wrap; gap:.4rem 1.1rem; font-size:1rem; }
+nav a { color:var(--accent); text-decoration:none; }
+nav a:hover { text-decoration:underline; }
+main { padding-top:1.5rem; padding-bottom:2rem; }
+h1 { font-size:2rem; line-height:1.2; }
+h2 { margin-top:2rem; }
+a { color:var(--accent); }
+.datum { color:var(--muted); font-size:.95rem; }
+.textlista { list-style:none; padding:0; }
+.textlista li { padding:.45rem 0; border-bottom:1px dotted var(--line); }
+.textlista .datum { float:right; }
+.tomt { color:var(--muted); font-style:italic; }
+blockquote { border-left:3px solid var(--line); margin-left:0; padding-left:1rem; color:#4a443a; }
+footer { border-top:1px solid var(--line); color:var(--muted); font-size:.95rem; padding-top:1rem; padding-bottom:2.5rem; }
+@media (prefers-color-scheme: dark) {
+  :root { --text:#e8e2d6; --muted:#a89d8a; --accent:#d99a5b; --bg:#1d1a16; --line:#3d362c; }
+  blockquote { color:#cfc6b4; }
+}

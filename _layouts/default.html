@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="sidhuvud">
+    <p class="sajttitel"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+    <p class="tagline">{{ site.tagline }}</p>
+    <nav>
+      <a href="{{ '/' | relative_url }}">Verkstaden</a>
+      <a href="{{ '/berattelser/' | relative_url }}">Berättelser</a>
+      <a href="{{ '/utkast-fragment/' | relative_url }}">Utkast &amp; fragment</a>
+      <a href="{{ '/anteckningar/' | relative_url }}">Anteckningar</a>
+      <a href="{{ '/fardigt/' | relative_url }}">Färdigt</a>
+      <a href="{{ '/om-verkstaden/' | relative_url }}">Om verkstaden</a>
+    </nav>
+  </header>
+  <main>
+    {% if page.title %}<h1>{{ page.title }}</h1>{% endif %}
+    {{ content }}
+  </main>
+  <footer>
+    <p>Lowes skriverier — en verkstad, inte en utställning.</p>
+  </footer>
+</body>
+</html>

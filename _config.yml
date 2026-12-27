@@ -1,0 +1,9 @@
+title: Lowes skriverier
+tagline: Nån ska få höra dom!
+description: En organiserad verkstad för berättelser under arbete.
+lang: sv
+url: "https://pajbullar.com"
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+exclude:
+  - README.md
