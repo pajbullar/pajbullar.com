@@ -9,7 +9,7 @@
   <meta name="color-scheme" content="dark">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=IM+Fell+English+SC&family=Pirata+One&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
@@ -17,11 +17,19 @@
     <div class="sidhuvud-inner">
       <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
       <filter id="skiss"><feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6"/></filter>
+      <!-- Sliten handtryckskänsla: lätt ojämna kanter på rubrikerna -->
+      <filter id="tryck" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter>
+      <filter id="tryck-liten" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.16" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.1"/></filter>
     </defs></svg>
       <svg class="orm" viewBox="0 0 800 120" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 95 C120 20 220 130 340 70 S560 5 660 60 S780 105 815 55"/><path class="orm-smal" d="M-10 108 C140 40 240 140 360 85 S580 22 680 72 S790 115 815 72"/></svg>
       <svg class="kors" viewBox="0 0 20 30" aria-hidden="true"><path d="M8 0h4v8h8v4h-8v18H8V12H0V8h8z"/></svg>
       <p class="sajttitel"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
-      <p class="tagline">{{ site.tagline }}</p>
+      <p class="tagline" role="img" aria-label="{{ site.tagline }}">
+        <svg class="tagline-vag" viewBox="0 0 640 40" aria-hidden="true">
+          <defs><path id="vaglinje" d="M2 26 C80 6 160 6 240 22 S400 38 480 20 S600 8 638 18"/></defs>
+          <text><textPath href="#vaglinje" textLength="632" lengthAdjust="spacingAndGlyphs">{{ site.tagline }}</textPath></text>
+        </svg>
+      </p>
     </div>
     <nav class="verktygsrad" aria-label="Verkstadens hyllor">
       <a href="{{ '/' | relative_url }}">

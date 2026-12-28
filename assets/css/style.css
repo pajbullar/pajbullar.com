@@ -10,6 +10,10 @@
   --hair:rgba(169,195,232,.55); --hair-svag:rgba(169,195,232,.28);
   /* Tresor-affischens täta grotesk: Archivo i tunga vikter, snäv spärrning */
   --display:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
+  /* Påskmörker-affischen: fraktur i titeln, gammal serif i kategorierna */
+  --fraktur:"Pirata One","IM Fell English SC",Georgia,serif;
+  --serif:"IM Fell English SC",Georgia,"Times New Roman",serif;
+  --vit:#f2f0e6; --rod:#e01b1b;
   --textfont:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
 }
 * { box-sizing:border-box; }
@@ -22,7 +26,7 @@ body {
 main, footer { max-width:46rem; margin:0 auto; padding:0 1.25rem; }
 main { padding-top:2.2rem; padding-bottom:3rem; }
 
-/* --- Sidhuvud: svart affisch, stor blekblå titel --- */
+/* --- Sidhuvud: svart affisch, vit frakturtitel --- */
 .sidhuvud {
   position:relative; overflow:hidden; background:#000;
   border-bottom:1px solid var(--hair);
@@ -43,16 +47,22 @@ main { padding-top:2.2rem; padding-bottom:3rem; }
   fill:var(--neon); filter:drop-shadow(0 0 5px rgba(166,226,46,.7));
 }
 .sajttitel {
-  position:relative; margin:0; font-family:var(--display); font-weight:900;
-  font-size:clamp(2.9rem,11vw,5.2rem); line-height:.92;
-  letter-spacing:-.03em; text-transform:uppercase;
+  position:relative; margin:0; font-family:var(--fraktur); font-weight:400;
+  font-size:clamp(3.4rem,13vw,6.2rem); line-height:1;
+  letter-spacing:.01em;
+  /* sliten, handtryckt: ojämna kanter + lätt bläckblödning */
+  filter:url(#tryck);
+  text-shadow:0 0 1px rgba(242,240,230,.4), .035em .035em 0 rgba(242,240,230,.14);
 }
-.sajttitel a { color:var(--bla); text-decoration:none; }
-.sajttitel a:hover { color:#c3d5f2; }
-.tagline {
-  position:relative; margin:.7rem 0 .4rem; color:var(--neon);
-  font-family:var(--display); font-size:.58rem; font-weight:700;
-  letter-spacing:.18em; text-transform:uppercase;
+.sajttitel a { color:var(--vit); text-decoration:none; }
+.sajttitel a:hover { color:#fff; }
+/* Sloganen: röd och vågig som affischens bandnamn, fortsatt fjantigt liten */
+.tagline { position:relative; margin:.55rem 0 .4rem; }
+.tagline-vag { display:block; width:100%; max-width:26rem; height:auto; overflow:visible; }
+.tagline-vag text {
+  font-family:var(--display); font-size:21px; font-weight:900;
+  letter-spacing:.5px; fill:var(--rod);
+  filter:url(#tryck-liten) drop-shadow(0 0 3px rgba(224,27,27,.45));
 }
 .tagline::after {
   content:""; display:block; margin-top:.9rem;
@@ -68,8 +78,8 @@ main { padding-top:2.2rem; padding-bottom:3rem; }
 .verktygsrad a {
   flex:1 1 28%; min-width:6.4rem; text-align:center;
   color:var(--bla); text-decoration:none; line-height:1.3;
-  font-family:var(--display); font-size:.92rem; font-weight:600;
-  letter-spacing:.14em; text-transform:uppercase;
+  font-family:var(--serif); font-size:1.08rem; font-weight:400;
+  letter-spacing:.07em;
   padding:.7rem .3rem .6rem; border:1px solid var(--hair-svag);
   background:rgba(169,195,232,.03);
   transition:border-color .15s ease, color .15s ease, background .15s ease;
@@ -91,17 +101,21 @@ input:focus-visible, textarea:focus-visible {
 
 /* --- Text --- */
 h1, h2, h3 {
-  font-family:var(--display); text-transform:uppercase;
-  letter-spacing:-.02em; color:var(--bla); line-height:1.02;
+  font-family:var(--serif); font-weight:400;
+  letter-spacing:.05em; color:var(--vit); line-height:1.08;
+  filter:url(#tryck-liten);
+  text-shadow:0 0 1px rgba(242,240,230,.35);
 }
-h1 { font-size:clamp(2rem,7vw,3rem); font-weight:900; margin:.2rem 0 1.2rem; }
+/* Inläggstitlar i fraktur, kategorirubriker i gammal serif som GOTH/SYNTH */
+h1 { font-family:var(--fraktur); font-size:clamp(2.4rem,8vw,3.6rem); letter-spacing:.01em; margin:.2rem 0 1.2rem; }
+h1.kategorirubrik { font-family:var(--serif); font-size:clamp(2.3rem,8vw,3.4rem); letter-spacing:.06em; }
 h1::after {
   content:""; display:block; margin-top:.7rem;
   border-top:1px solid var(--hair);
   box-shadow:0 4px 0 -3px var(--hair-svag);
 }
-h2 { font-size:1.55rem; font-weight:800; margin-top:2.4rem; }
-h3 { font-size:1.2rem; }
+h2 { font-size:1.75rem; margin-top:2.4rem; }
+h3 { font-size:1.35rem; }
 a { color:var(--neon); text-underline-offset:.18em; }
 a:hover { color:var(--neon-ljus); }
 strong { color:#fff; }
@@ -153,12 +167,12 @@ footer p::before { content:"† "; color:var(--neon); }
 .bank-papper li:hover { border-color:var(--neon); background:rgba(166,226,46,.05); }
 .bank-papper li:focus-within { outline:2px solid var(--neon); outline-offset:3px; }
 .bank-papper a {
-  font-family:var(--display); font-size:1.3rem; font-weight:700;
-  letter-spacing:-.01em; text-transform:uppercase;
-  text-decoration:none; color:var(--bla);
+  font-family:var(--serif); font-size:1.45rem; font-weight:400;
+  letter-spacing:.04em;
+  text-decoration:none; color:var(--vit);
 }
 .bank-papper a::after { content:""; position:absolute; inset:0; }
-.bank-papper li:hover a { color:#c3d5f2; }
+.bank-papper li:hover a { color:#fff; }
 .bank-papper .meta {
   display:flex; flex-wrap:wrap; gap:.4rem .9rem; align-items:baseline;
   margin-top:.35rem; font-size:.92rem; color:var(--muted);
@@ -185,9 +199,9 @@ footer p::before { content:"† "; color:var(--neon); }
 .kommentarer h2 { margin-top:.2rem; }
 .kommentar-formular { display:grid; gap:1rem; }
 .kommentar-formular label {
-  display:grid; gap:.35rem; font-family:var(--display);
-  letter-spacing:.14em; text-transform:uppercase; font-size:.92rem;
-  color:var(--bla);
+  display:grid; gap:.35rem; font-family:var(--serif);
+  letter-spacing:.07em; font-size:1.05rem;
+  color:var(--vit);
 }
 .kommentar-formular input, .kommentar-formular textarea {
   font-family:var(--textfont); font-size:1rem;
@@ -236,9 +250,9 @@ footer p::before { content:"† "; color:var(--neon); }
   border:1px solid var(--hair-svag);
 }
 .samling-namn {
-  display:block; margin-top:.7rem; font-family:var(--display);
-  font-size:1.25rem; font-weight:700; letter-spacing:.04em;
-  text-transform:uppercase; color:var(--bla);
+  display:block; margin-top:.7rem; font-family:var(--serif);
+  font-size:1.4rem; font-weight:400; letter-spacing:.05em;
+  color:var(--vit);
 }
 .samling-antal {
   display:block; margin-top:.15rem; color:var(--neon);
