@@ -2,7 +2,7 @@
 layout: post
 title: "Idéer till musikquiz"
 date: 2025-06-06
-shelf: anteckningar
+shelf: utkast-fragment
 ---
 
 **Vart tog ödet Nordman?**  

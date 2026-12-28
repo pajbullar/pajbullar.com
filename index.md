@@ -14,7 +14,7 @@ Så här är det organiserat:
 
 * **Berättelser** — längre texter och projekt, i läsordning
 * **Utkast & fragment** — öppningar, scener och stycken som ännu inte hittat hem
-* **Anteckningar** — personer, platser, research och idéer
+* **Inspiration & referenser** — sparade bilder och referensmaterial i samlingar
 * **Färdigt** — det som är klart att läsa från början till slut
 
 Platsen jag mina idéer bor på.
