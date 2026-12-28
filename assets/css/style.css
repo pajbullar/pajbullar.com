@@ -48,7 +48,7 @@ main { padding-top:2.2rem; padding-bottom:3rem; }
 }
 .sajttitel {
   position:relative; margin:0; font-family:var(--fraktur); font-weight:400;
-  font-size:clamp(3.4rem,13vw,6.2rem); line-height:1;
+  font-size:clamp(2.7rem,10.5vw,5.6rem); line-height:1.02;
   letter-spacing:.01em;
   /* sliten, handtryckt: ojämna kanter + lätt bläckblödning */
   filter:url(#tryck);
@@ -56,17 +56,28 @@ main { padding-top:2.2rem; padding-bottom:3rem; }
 }
 .sajttitel a { color:var(--vit); text-decoration:none; }
 .sajttitel a:hover { color:#fff; }
-/* Sloganen: röd och vågig som affischens bandnamn, fortsatt fjantigt liten */
-.tagline { position:relative; margin:.55rem 0 .4rem; }
-.tagline-vag { display:block; width:100%; max-width:26rem; height:auto; overflow:visible; }
-.tagline-vag text {
-  font-family:var(--display); font-size:21px; font-weight:900;
-  letter-spacing:.5px; fill:var(--rod);
-  filter:url(#tryck-liten) drop-shadow(0 0 3px rgba(224,27,27,.45));
+/* Sloganen: liten och benvit som titeln, rak baslinje */
+.tagline {
+  position:relative; margin:.55rem 0 .4rem;
+  font-family:var(--serif); font-size:1.02rem; letter-spacing:.06em;
+  color:var(--vit);
+  filter:url(#tryck-liten);
+  text-shadow:0 0 1px rgba(242,240,230,.35);
 }
-.tagline::after {
-  content:""; display:block; margin-top:.9rem;
+.sidhuvud-rad {
+  position:relative; display:flex; align-items:center; gap:1.4rem;
+}
+.sidhuvud-text { flex:1 1 auto; min-width:0; }
+.sidhuvud-rad::after {
+  content:""; position:absolute; left:0; right:0; bottom:-.9rem;
   border-top:1px solid var(--hair);
+}
+/* Lowes egen teckning i headern, inramad som affischens rektanglar */
+.header-teckning {
+  flex:0 0 auto; width:clamp(6.5rem,22vw,10.5rem); height:clamp(6.5rem,22vw,10.5rem);
+  object-fit:cover; display:block;
+  border:1px solid var(--hair); background:#000;
+  outline:1px solid var(--hair-svag); outline-offset:5px;
 }
 
 /* --- Verktygsrad: verktyg i tunna ramar --- */
@@ -109,6 +120,14 @@ h1, h2, h3 {
 /* Inläggstitlar i fraktur, kategorirubriker i gammal serif som GOTH/SYNTH */
 h1 { font-family:var(--fraktur); font-size:clamp(2.4rem,8vw,3.6rem); letter-spacing:.01em; margin:.2rem 0 1.2rem; }
 h1.kategorirubrik { font-family:var(--serif); font-size:clamp(2.3rem,8vw,3.4rem); letter-spacing:.06em; }
+/* Verkstaden: röd och vågig som affischens röda bandnamn */
+h1.verkstaden-vag { filter:none; text-shadow:none; }
+h1.verkstaden-vag svg { display:block; width:100%; max-width:34rem; height:auto; overflow:visible; }
+h1.verkstaden-vag text {
+  font-family:var(--display); font-size:74px; font-weight:900;
+  letter-spacing:1px; fill:var(--rod);
+  filter:url(#tryck-liten) drop-shadow(0 0 4px rgba(224,27,27,.45));
+}
 h1::after {
   content:""; display:block; margin-top:.7rem;
   border-top:1px solid var(--hair);
