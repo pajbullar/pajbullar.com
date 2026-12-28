@@ -28,7 +28,7 @@
           <p class="sajttitel"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
           <p class="tagline">{{ site.tagline }}</p>
         </div>
-        <img class="header-teckning" src="{{ '/assets/images/header-teckning.jpg' | relative_url }}" alt="Lowes egen teckning: virvlande marmorerade mönster i persikofärgat och vitt" width="720" height="720">
+        <figure class="header-panel"><img class="header-teckning" src="{{ '/assets/images/serie/late-nights.jpg' | relative_url }}" alt="Lowes egen målning Late nights: en blå glasflaska med hav och måne inuti" width="640" height="696"><figcaption>late nights 🌙</figcaption></figure>
       </div>
     </div>
     <nav class="verktygsrad" aria-label="Verkstadens hyllor">
@@ -57,13 +57,17 @@
         <span>Om verkstaden</span>
       </a>
     </nav>
+    <div class="vagremsa" aria-hidden="true"></div>
   </header>
-  <main>
+  <main class="serie-main">
     {% if page.title %}{% if page.url == "/" %}<h1 class="kategorirubrik verkstaden-vag" aria-label="Verkstaden"><svg viewBox="0 0 640 96" aria-hidden="true"><defs><path id="verkstadsvag" d="M2 66 C90 30 170 28 260 52 S430 88 520 58 S610 34 638 48"/></defs><text><textPath href="#verkstadsvag" textLength="632" lengthAdjust="spacingAndGlyphs">Verkstaden</textPath></text></svg></h1>{% else %}<h1{% unless page.shelf %} class="kategorirubrik"{% endunless %}>{{ page.title }}</h1>{% endif %}{% endif %}
     {{ content }}
   </main>
-  <footer>
-    <p>Lowes skriverier — en verkstad, inte en utställning.</p>
+  <footer class="serie-fot">
+    <div class="fot-panel fot-text"><p>Lowes skriverier — en verkstad, inte en utställning.</p><p class="fot-liten">teckningar &amp; målningar: Lowe</p></div>
+    <figure class="fot-panel fot-bild"><img src="{{ '/assets/images/serie/manet.jpg' | relative_url }}" alt="Lowes egen teckning: en manet bland bubblor i svart bläck" loading="lazy"></figure>
+    <figure class="fot-panel fot-bild"><img src="{{ '/assets/images/serie/sjojungfru.jpg' | relative_url }}" alt="Lowes egen teckning: en sjöjungfru med bubblig stjärt i svart bläck" loading="lazy"></figure>
+    <figure class="fot-panel fot-bild fot-peach"><img src="{{ '/assets/images/header-teckning.jpg' | relative_url }}" alt="Lowes egen teckning: virvlande marmorerade mönster i persikofärgat och vitt" loading="lazy"></figure>
   </footer>
 </body>
 </html>
