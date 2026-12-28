@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Verkstaden
+title: Välkommen
 permalink: /
 ---
 
