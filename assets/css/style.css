@@ -8,15 +8,16 @@
   --neon:#a6e22e; --neon-ljus:#c9ff57;
   --bla:#a9c3e8; --bla-mork:#7e9cc9;
   --hair:rgba(169,195,232,.55); --hair-svag:rgba(169,195,232,.28);
-  --display:"Archivo Narrow","Arial Narrow","Helvetica Neue Condensed",
-    "Liberation Sans Narrow",Arial,sans-serif;
+  /* Tresor-affischens täta grotesk: Archivo i tunga vikter, snäv spärrning */
+  --display:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --textfont:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
 }
 * { box-sizing:border-box; }
 ::selection { background:var(--neon); color:#030504; }
 body {
   margin:0; color:var(--text); background:var(--bg);
-  font-family:Georgia,"Times New Roman",serif;
-  font-size:1.125rem; line-height:1.7;
+  font-family:var(--textfont); font-weight:450; letter-spacing:-.01em;
+  font-size:1.06rem; line-height:1.65;
 }
 main, footer { max-width:46rem; margin:0 auto; padding:0 1.25rem; }
 main { padding-top:2.2rem; padding-bottom:3rem; }
@@ -42,16 +43,16 @@ main { padding-top:2.2rem; padding-bottom:3rem; }
   fill:var(--neon); filter:drop-shadow(0 0 5px rgba(166,226,46,.7));
 }
 .sajttitel {
-  position:relative; margin:0; font-family:var(--display); font-weight:800;
-  font-size:clamp(2.9rem,11vw,5.2rem); line-height:.95;
-  letter-spacing:.005em; text-transform:uppercase;
+  position:relative; margin:0; font-family:var(--display); font-weight:900;
+  font-size:clamp(2.9rem,11vw,5.2rem); line-height:.92;
+  letter-spacing:-.03em; text-transform:uppercase;
 }
 .sajttitel a { color:var(--bla); text-decoration:none; }
 .sajttitel a:hover { color:#c3d5f2; }
 .tagline {
   position:relative; margin:.7rem 0 .4rem; color:var(--neon);
-  font-family:var(--display); font-size:1rem; font-weight:600;
-  letter-spacing:.22em; text-transform:uppercase;
+  font-family:var(--display); font-size:.58rem; font-weight:700;
+  letter-spacing:.18em; text-transform:uppercase;
 }
 .tagline::after {
   content:""; display:block; margin-top:.9rem;
@@ -91,15 +92,15 @@ input:focus-visible, textarea:focus-visible {
 /* --- Text --- */
 h1, h2, h3 {
   font-family:var(--display); text-transform:uppercase;
-  letter-spacing:.04em; color:var(--bla); line-height:1.1;
+  letter-spacing:-.02em; color:var(--bla); line-height:1.02;
 }
-h1 { font-size:clamp(2rem,7vw,3rem); font-weight:800; margin:.2rem 0 1.2rem; }
+h1 { font-size:clamp(2rem,7vw,3rem); font-weight:900; margin:.2rem 0 1.2rem; }
 h1::after {
   content:""; display:block; margin-top:.7rem;
   border-top:1px solid var(--hair);
   box-shadow:0 4px 0 -3px var(--hair-svag);
 }
-h2 { font-size:1.55rem; font-weight:700; margin-top:2.4rem; }
+h2 { font-size:1.55rem; font-weight:800; margin-top:2.4rem; }
 h3 { font-size:1.2rem; }
 a { color:var(--neon); text-underline-offset:.18em; }
 a:hover { color:var(--neon-ljus); }
@@ -149,7 +150,7 @@ footer p::before { content:"† "; color:var(--neon); }
 .bank-papper li:focus-within { outline:2px solid var(--neon); outline-offset:3px; }
 .bank-papper a {
   font-family:var(--display); font-size:1.3rem; font-weight:700;
-  letter-spacing:.03em; text-transform:uppercase;
+  letter-spacing:-.01em; text-transform:uppercase;
   text-decoration:none; color:var(--bla);
 }
 .bank-papper a::after { content:""; position:absolute; inset:0; }
@@ -185,7 +186,7 @@ footer p::before { content:"† "; color:var(--neon); }
   color:var(--bla);
 }
 .kommentar-formular input, .kommentar-formular textarea {
-  font-family:Georgia,"Times New Roman",serif; font-size:1rem;
+  font-family:var(--textfont); font-size:1rem;
   letter-spacing:normal; text-transform:none;
   color:var(--text); background:#000;
   border:1px solid var(--hair-svag); padding:.6rem .7rem; width:100%;
