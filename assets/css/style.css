@@ -1,277 +1,242 @@
-/* Lowes skriverier — verkstad i bläck, papper och trä.
-   Stilistisk inspiration: svartvita tuschillustrationer med stjärnor,
-   måne, prickar och vågornament. */
+/* Lowes skriverier — mörk verkstad i affischkänsla.
+   Stilistisk inspiration: svart klubbaffisch med neongrönt,
+   blekblå displaytyp och tunna ramlinjer. */
 :root {
-  --text:#141a24; --muted:#5d5340; --accent:#173a5e;
-  --bg:#e9b558; --papper:#fdf6e3; --line:#c99b4a;
-  --black:#0d1b2e; --cream:#f7ead0;
-  --tra:#b57a2e; --tra-mork:#173a5e; --tra-ljus:#d99a3d;
+  color-scheme: dark;
+  --bg:#030504; --panel:#070a08; --panel-2:#0a0f0b;
+  --text:#e9edf6; --muted:#a7b2c4;
+  --neon:#a6e22e; --neon-ljus:#c9ff57;
+  --bla:#a9c3e8; --bla-mork:#7e9cc9;
+  --hair:rgba(169,195,232,.55); --hair-svag:rgba(169,195,232,.28);
+  --display:"Archivo Narrow","Arial Narrow","Helvetica Neue Condensed",
+    "Liberation Sans Narrow",Arial,sans-serif;
 }
 * { box-sizing:border-box; }
+::selection { background:var(--neon); color:#030504; }
 body {
-  margin:0; color:var(--text);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size:1.125rem; line-height:1.65;
-  background-color:var(--bg);
-  background-image:
-    linear-gradient(rgba(23,58,94,.09) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(23,58,94,.09) 1px, transparent 1px),
-    radial-gradient(circle, rgba(120,75,20,.16) .7px, transparent 1.3px),
-    radial-gradient(circle, rgba(255,244,214,.35) .8px, transparent 1.4px);
-  background-size:28px 28px, 28px 28px, 9px 11px, 13px 7px;
+  margin:0; color:var(--text); background:var(--bg);
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:1.125rem; line-height:1.7;
 }
-main, footer { max-width:44rem; margin:0 auto; padding:0 1.25rem; }
-main { padding-top:1.5rem; padding-bottom:2.5rem; }
+main, footer { max-width:46rem; margin:0 auto; padding:0 1.25rem; }
+main { padding-top:2.2rem; padding-bottom:3rem; }
 
-/* --- Sidhuvud: natthimmel i bläck --- */
+/* --- Sidhuvud: svart affisch, stor blekblå titel --- */
 .sidhuvud {
-  position:relative; color:var(--cream); background-color:var(--black);
-  background-image:
-    radial-gradient(circle, rgba(245,238,221,.9) 1.2px, transparent 1.8px),
-    radial-gradient(circle, rgba(245,238,221,.55) 1px, transparent 1.6px),
-    radial-gradient(circle, rgba(245,238,221,.35) .8px, transparent 1.4px);
-  background-size:130px 90px, 90px 70px, 57px 47px;
-  background-position:12px 18px, 55px 8px, 30px 40px;
+  position:relative; overflow:hidden; background:#000;
+  border-bottom:1px solid var(--hair);
 }
 .sidhuvud-inner {
-  position:relative; max-width:44rem; margin:0 auto;
-  padding:2.4rem 1.25rem .4rem;
+  position:relative; max-width:46rem; margin:0 auto;
+  padding:2.6rem 1.25rem .6rem;
 }
-.mane {
-  position:absolute; top:1.4rem; right:1.4rem; width:2rem; height:2rem;
-  fill:var(--cream); opacity:.92; transform:rotate(18deg);
+.orm {
+  position:absolute; left:-2rem; right:-2rem; top:2.2rem; width:calc(100% + 4rem);
+  height:7.5rem; opacity:.5; pointer-events:none;
+  filter:drop-shadow(0 0 6px rgba(166,226,46,.65));
 }
-.sajttitel { font-size:2rem; margin:0; letter-spacing:.01em; }
-.sajttitel a { color:var(--cream); text-decoration:none; }
-.tagline { color:#f0c978; font-style:italic; margin:.15rem 0 .6rem; }
-.vagor { display:block; width:100%; height:26px; }
-.vagor path { fill:var(--bg); }
+.orm path { fill:none; stroke:var(--neon); stroke-width:5; stroke-linecap:round; }
+.orm .orm-smal { stroke-width:1.6; opacity:.8; }
+.kors {
+  position:absolute; top:1.5rem; right:1.4rem; width:1.15rem; height:1.7rem;
+  fill:var(--neon); filter:drop-shadow(0 0 5px rgba(166,226,46,.7));
+}
+.sajttitel {
+  position:relative; margin:0; font-family:var(--display); font-weight:800;
+  font-size:clamp(2.9rem,11vw,5.2rem); line-height:.95;
+  letter-spacing:.005em; text-transform:uppercase;
+}
+.sajttitel a { color:var(--bla); text-decoration:none; }
+.sajttitel a:hover { color:#c3d5f2; }
+.tagline {
+  position:relative; margin:.7rem 0 .4rem; color:var(--neon);
+  font-family:var(--display); font-size:1rem; font-weight:600;
+  letter-spacing:.22em; text-transform:uppercase;
+}
+.tagline::after {
+  content:""; display:block; margin-top:.9rem;
+  border-top:1px solid var(--hair);
+}
 
-/* --- Verktygsrad: verktyg på en pegboard --- */
+/* --- Verktygsrad: verktyg i tunna ramar --- */
 .verktygsrad {
-  max-width:44rem; margin:.8rem auto 0; padding:.9rem 1.25rem 1.5rem;
-  display:flex; flex-wrap:wrap; gap:.6rem .9rem;
-  background-image:radial-gradient(circle, rgba(245,238,221,.28) 2px, transparent 2.6px);
-  background-size:26px 26px; background-position:center 6px;
-  border-top:1px dotted rgba(245,238,221,.4);
+  position:relative; max-width:46rem; margin:0 auto;
+  padding:1.1rem 1.25rem 1.6rem;
+  display:flex; flex-wrap:wrap; gap:.6rem;
 }
 .verktygsrad a {
-  flex:1 1 28%; min-width:6.2rem; text-align:center;
-  color:var(--cream); text-decoration:none; font-size:.98rem; line-height:1.25;
-  padding:.55rem .3rem .5rem; border:1px solid rgba(245,238,221,.35);
-  border-radius:3px 3px 10px 10px; background:rgba(245,238,221,.05);
-  transition:transform .15s ease, background .15s ease;
+  flex:1 1 28%; min-width:6.4rem; text-align:center;
+  color:var(--bla); text-decoration:none; line-height:1.3;
+  font-family:var(--display); font-size:.92rem; font-weight:600;
+  letter-spacing:.14em; text-transform:uppercase;
+  padding:.7rem .3rem .6rem; border:1px solid var(--hair-svag);
+  background:rgba(169,195,232,.03);
+  transition:border-color .15s ease, color .15s ease, background .15s ease;
 }
 .verktygsrad a:hover, .verktygsrad a:focus-visible {
-  background:rgba(245,238,221,.14); transform:translateY(2px) rotate(-.6deg);
+  color:var(--neon-ljus); border-color:var(--neon);
+  background:rgba(166,226,46,.06);
 }
 .verktygsrad svg {
-  display:block; width:1.7rem; height:1.7rem; margin:0 auto .3rem;
-  fill:none; stroke:var(--cream); stroke-width:1.5;
+  display:block; width:1.6rem; height:1.6rem; margin:0 auto .35rem;
+  fill:none; stroke:var(--neon); stroke-width:1.5;
   stroke-linecap:round; stroke-linejoin:round;
+  filter:url(#skiss) drop-shadow(0 0 3px rgba(166,226,46,.45));
+}
+a:focus-visible, button:focus-visible,
+input:focus-visible, textarea:focus-visible {
+  outline:2px solid var(--neon); outline-offset:2px;
 }
 
 /* --- Text --- */
-h1 { font-size:2rem; line-height:1.2; }
-h2 { margin-top:2.2rem; }
-a { color:var(--accent); }
-.datum { color:var(--muted); font-size:.95rem; }
+h1, h2, h3 {
+  font-family:var(--display); text-transform:uppercase;
+  letter-spacing:.04em; color:var(--bla); line-height:1.1;
+}
+h1 { font-size:clamp(2rem,7vw,3rem); font-weight:800; margin:.2rem 0 1.2rem; }
+h1::after {
+  content:""; display:block; margin-top:.7rem;
+  border-top:1px solid var(--hair);
+  box-shadow:0 4px 0 -3px var(--hair-svag);
+}
+h2 { font-size:1.55rem; font-weight:700; margin-top:2.4rem; }
+h3 { font-size:1.2rem; }
+a { color:var(--neon); text-underline-offset:.18em; }
+a:hover { color:var(--neon-ljus); }
+strong { color:#fff; }
+.datum {
+  color:var(--neon); font-family:var(--display); font-size:.95rem;
+  letter-spacing:.18em; text-transform:uppercase;
+}
 .textlista { list-style:none; padding:0; }
-.textlista li { padding:.45rem 0; border-bottom:1px dotted var(--line); }
+.textlista li { padding:.55rem 0; border-bottom:1px solid var(--hair-svag); }
 .textlista .datum { float:right; }
 .tomt { color:var(--muted); font-style:italic; }
 blockquote {
-  border-left:3px solid var(--line); margin-left:0;
-  padding-left:1rem; color:#4a443a;
+  border-left:1px solid var(--neon); margin-left:0;
+  padding-left:1.1rem; color:#cfd8e8;
 }
 img { max-width:100%; height:auto; }
 figure { margin:2rem 0; }
-figure img { display:block; border:1px solid var(--line); background:var(--papper); }
-figcaption { color:var(--muted); font-size:.95rem; margin-top:.4rem; }
+figure img {
+  display:block; border:1px solid var(--hair); background:#000;
+  outline:1px solid var(--hair-svag); outline-offset:5px;
+}
+figcaption { color:var(--muted); font-size:.95rem; margin-top:.7rem; }
 footer {
-  border-top:1px solid var(--line); color:var(--muted);
-  font-size:.95rem; padding-top:1rem; padding-bottom:2.5rem;
+  border-top:1px solid var(--hair); color:var(--muted);
+  font-size:.95rem; padding-top:1.1rem; padding-bottom:2.6rem;
 }
+footer p::before { content:"† "; color:var(--neon); }
 
-/* --- Bänken: senaste texterna som papper på arbetsbänken --- */
-.bank { margin-top:2.6rem; }
+/* --- Bänken: mörka kort i tunna ramar --- */
+.bank { margin-top:2.8rem; }
 .bank h2 { margin:0 0 .2rem; }
-.bank .bank-undertext { color:var(--muted); font-style:italic; margin:.1rem 0 1rem; }
+.bank .bank-undertext { color:var(--muted); font-style:italic; margin:.1rem 0 1.1rem; }
 .bank-yta {
-  position:relative; padding:1.3rem 1.1rem 1.5rem;
-  background:
-    repeating-linear-gradient(90deg, rgba(0,0,0,.06) 0 2px, transparent 2px 92px),
-    linear-gradient(180deg, var(--tra-ljus), var(--tra) 55%, var(--tra-mork));
-  border-radius:6px 6px 3px 3px;
-  box-shadow:0 10px 22px rgba(60,40,15,.28), inset 0 2px 0 rgba(255,240,210,.5);
+  position:relative; padding:1.2rem 1.1rem 1.3rem;
+  background:var(--panel); border:1px solid var(--hair);
+  outline:1px solid var(--hair-svag); outline-offset:6px;
 }
-.bank-papper { list-style:none; margin:0; padding:0; display:grid; gap:.85rem; }
+.bank-papper { list-style:none; margin:0; padding:0; display:grid; gap:.8rem; }
 .bank-papper li {
-  background:var(--papper); border:1.5px solid #173a5e; border-radius:2px;
-  padding:.8rem 1rem .7rem; box-shadow:0 3px 8px rgba(50,35,10,.25);
+  position:relative; cursor:pointer;
+  background:var(--panel-2); border:1px solid var(--hair-svag);
+  padding:.85rem 1rem .75rem;
+  transition:border-color .15s ease, background .15s ease;
 }
-.bank-papper li:nth-child(odd)  { transform:rotate(-.7deg); }
-.bank-papper li:nth-child(even) { transform:rotate(.6deg); }
-.bank-papper a { font-size:1.12rem; text-decoration:none; color:var(--text); }
-.bank-papper a:hover { color:var(--accent); text-decoration:underline; }
+.bank-papper li:hover { border-color:var(--neon); background:rgba(166,226,46,.05); }
+.bank-papper li:focus-within { outline:2px solid var(--neon); outline-offset:3px; }
+.bank-papper a {
+  font-family:var(--display); font-size:1.3rem; font-weight:700;
+  letter-spacing:.03em; text-transform:uppercase;
+  text-decoration:none; color:var(--bla);
+}
+.bank-papper a::after { content:""; position:absolute; inset:0; }
+.bank-papper li:hover a { color:#c3d5f2; }
 .bank-papper .meta {
-  display:flex; flex-wrap:wrap; gap:.4rem .8rem; align-items:baseline;
-  margin-top:.25rem; font-size:.92rem; color:var(--muted);
+  display:flex; flex-wrap:wrap; gap:.4rem .9rem; align-items:baseline;
+  margin-top:.35rem; font-size:.92rem; color:var(--muted);
 }
 .hylla-etikett {
-  font-size:.8rem; letter-spacing:.06em; text-transform:uppercase;
-  border:1px solid var(--tra); color:#173a5e;
-  border-radius:999px; padding:.05rem .55rem; background:#f3d492;
+  font-family:var(--display); font-size:.8rem; font-weight:600;
+  letter-spacing:.18em; text-transform:uppercase;
+  border:1px solid var(--neon); color:var(--neon);
+  padding:.08rem .55rem;
 }
-.bank-ben {
-  display:flex; justify-content:space-between; padding:0 1.6rem;
-}
+.bank-ben { display:flex; justify-content:space-between; padding:0 1.8rem; }
 .bank-ben span {
-  width:1.1rem; height:3.2rem;
-  background:linear-gradient(90deg, var(--tra-mork), var(--tra) 60%, var(--tra-mork));
-  border-radius:0 0 3px 3px; box-shadow:0 6px 10px rgba(60,40,15,.25);
+  width:1px; height:2.6rem; background:var(--hair);
+  box-shadow:6px 0 0 var(--hair-svag);
 }
-.bank-golv {
-  height:.55rem; margin-top:0; border-radius:50%;
-  background:radial-gradient(ellipse at center, rgba(60,40,15,.30), transparent 70%);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text:#f2e7cf; --muted:#c9b48c; --accent:#f0c978;
-    --bg:#0d1b2e; --papper:#16283f; --line:#33506f;
-  }
-  body { background-image:
-    linear-gradient(rgba(180,190,215,.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(180,190,215,.05) 1px, transparent 1px); }
-  blockquote { color:#cfc6b4; }
-  .bank-papper li { border-color:#f0c978; }
-  .hylla-etikett { background:#0d1b2e; color:#f0c978; }
-}
-
-/* --- Handritade detaljer: ojämna linjer, tejp, stygn --- */
-h1, h2 { text-decoration: underline wavy rgba(23,58,94,.45) 1.5px; text-underline-offset: .18em; }
-.verktygsrad a {
-  border:1.5px solid rgba(247,234,208,.65);
-  border-radius:255px 14px 225px 14px/14px 225px 14px 255px;
-}
-.verktygsrad a:nth-child(even) { transform:rotate(.5deg); }
-.verktygsrad a:nth-child(odd)  { transform:rotate(-.4deg); }
-.verktygsrad svg { stroke-linecap:round; filter:drop-shadow(1px 1px 0 rgba(0,0,0,.45)); }
-.bank-yta {
-  border:2px solid #0d1b2e;
-  border-radius:14px 4px 16px 5px/5px 16px 4px 14px;
-  background:
-    repeating-linear-gradient(90deg, rgba(13,27,46,.18) 0 2px, transparent 2px 92px),
-    repeating-linear-gradient(0deg, rgba(255,240,200,.07) 0 3px, transparent 3px 7px),
-    linear-gradient(180deg, var(--tra-ljus), var(--tra) 55%, #96590f);
-}
-.bank-papper li {
-  position:relative;
-  border-radius:3px 14px 4px 12px/12px 4px 14px 3px;
-}
-.bank-papper li::before {
-  content:""; position:absolute; top:-.55rem; left:50%;
-  width:4.2rem; height:1.05rem; transform:translateX(-50%) rotate(-2deg);
-  background:rgba(247,234,208,.75);
-  border-left:1px dashed rgba(23,58,94,.5);
-  border-right:1px dashed rgba(23,58,94,.5);
-  box-shadow:0 1px 3px rgba(50,35,10,.25);
-}
-.bank-papper li:nth-child(even)::before { transform:translateX(-50%) rotate(2.5deg); }
-.hylla-etikett { border:1.5px dashed #173a5e; transform:rotate(-1deg); }
-.textlista li { border-bottom:1.5px dotted rgba(23,58,94,.55); }
-figure img {
-  border:2px solid #0d1b2e;
-  border-radius:4px 14px 5px 12px/12px 5px 14px 4px;
-  box-shadow:3px 4px 0 rgba(13,27,46,.35);
-}
-blockquote { border-left:3px dashed #173a5e; }
-footer { border-top:2px dotted rgba(23,58,94,.55); }
-
-/* --- Gammelrosa accent + mindre slogan --- */
-:root { --rosa:#a34a5e; --rosa-ljus:#e8a7b8; }
-.tagline { font-size:.95rem; }
-h1, h2 { color:var(--text); }
-.sajttitel a { color:var(--cream); }
-.bank-papper li::before { background:rgba(247,234,208,.75); }
-.hylla-etikett { border-color:#173a5e; color:#173a5e; background:#f3d492; }
-.mane { fill:var(--cream); }
-@media (prefers-color-scheme: dark) {
-  h1, h2 { color:var(--text); }
-  .hylla-etikett { color:#f0c978; border-color:#f0c978; background:#0d1b2e; }
-}
+.bank-golv { height:1px; background:var(--hair-svag); }
 
 /* --- Kommentarer --- */
 .kommentarer {
-  margin-top:3rem; padding:1.2rem 1.2rem 1.4rem;
-  background:var(--papper); border:1.5px solid #173a5e;
-  border-radius:4px 16px 5px 14px/14px 5px 16px 4px;
-  box-shadow:3px 4px 0 rgba(23,58,94,.35);
+  margin-top:3rem; padding:1.3rem 1.3rem 1.5rem;
+  background:var(--panel); border:1px solid var(--hair);
+  outline:1px solid var(--hair-svag); outline-offset:6px;
 }
 .kommentarer h2 { margin-top:.2rem; }
 .kommentar-formular { display:grid; gap:1rem; }
-.kommentar-formular label { display:grid; gap:.3rem; font-size:1rem; }
+.kommentar-formular label {
+  display:grid; gap:.35rem; font-family:var(--display);
+  letter-spacing:.14em; text-transform:uppercase; font-size:.92rem;
+  color:var(--bla);
+}
 .kommentar-formular input, .kommentar-formular textarea {
-  font:inherit; font-size:1rem; color:var(--text);
-  background:var(--bg); border:1.5px solid var(--line);
-  border-radius:3px 10px 4px 9px/9px 4px 10px 3px;
-  padding:.55rem .7rem; width:100%;
+  font-family:Georgia,"Times New Roman",serif; font-size:1rem;
+  letter-spacing:normal; text-transform:none;
+  color:var(--text); background:#000;
+  border:1px solid var(--hair-svag); padding:.6rem .7rem; width:100%;
 }
 .kommentar-formular input:focus, .kommentar-formular textarea:focus {
-  outline:2px dashed #173a5e; outline-offset:2px;
+  border-color:var(--neon);
 }
 .kommentar-formular button {
-  font:inherit; justify-self:start; cursor:pointer;
-  background:#173a5e; color:#fdf6e3; border:1.5px solid #0d1b2e;
-  border-radius:255px 14px 225px 14px/14px 225px 14px 255px;
-  padding:.5rem 1.3rem; transform:rotate(-.5deg);
+  font-family:var(--display); font-size:1rem; font-weight:700;
+  letter-spacing:.18em; text-transform:uppercase;
+  justify-self:start; cursor:pointer;
+  background:transparent; color:var(--neon);
+  border:1px solid var(--neon); padding:.6rem 1.4rem;
+  transition:background .15s ease, color .15s ease;
 }
-.kommentar-formular button:hover { transform:rotate(.4deg) translateY(1px); }
+.kommentar-formular button:hover { background:var(--neon); color:#030504; }
 .honungsburk { position:absolute; left:-9999px; width:1px; height:1px; }
-.kommentar-tack { display:none; color:#173a5e; font-style:italic; }
+.kommentar-tack { display:none; color:var(--neon); font-style:italic; }
 .kommentar-tack:target { display:block; }
+.tillbaka { margin-top:2rem; }
 
-/* Verktygsikoner: handskissade linjer */
-.verktygsrad svg {
-  filter:url(#skiss) drop-shadow(1px 1px 0 rgba(0,0,0,.45));
-  stroke-width:1.8;
+/* --- Inspirationsvägg och samlingar --- */
+.inspirationsvagg {
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));
+  gap:1.6rem; margin-top:1.8rem;
 }
-
-/* Rosa endast på kategorirubriken */
-h1.kategorirubrik { color:var(--rosa); }
-@media (prefers-color-scheme: dark) {
-  h1.kategorirubrik { color:var(--rosa-ljus); }
-}
-
-/* Hela pappret på bänken är klickbart */
-.bank-papper li { cursor:pointer; transition:transform .15s ease, box-shadow .15s ease; }
-.bank-papper li a::after { content:""; position:absolute; inset:0; }
-.bank-papper li:hover { box-shadow:0 6px 14px rgba(50,35,10,.35); }
-.bank-papper li:nth-child(odd):hover  { transform:rotate(-.2deg) translateY(-2px); }
-.bank-papper li:nth-child(even):hover { transform:rotate(.2deg) translateY(-2px); }
-.bank-papper li:focus-within { outline:2px dashed #173a5e; outline-offset:3px; }
-
-/* Inspirationsvägg */
-.inspirationsvagg { display:grid; grid-template-columns:repeat(auto-fill,minmax(15rem,1fr)); gap:1.4rem; margin-top:1.6rem; }
 .inspirationsvagg figure { margin:0; }
-.inspirationsvagg figure:nth-child(odd) { transform:rotate(-.8deg); }
-.inspirationsvagg figure:nth-child(even) { transform:rotate(.7deg); }
 .inspirationsvagg img { width:100%; }
 .inspirationsvagg figcaption { font-size:.92rem; }
-
-/* Samlingar på Inspiration & referenser */
-.samlingar { display:grid; grid-template-columns:repeat(auto-fill,minmax(13rem,1fr)); gap:1.4rem; margin-top:1.6rem; }
+.samlingar {
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));
+  gap:1.6rem; margin-top:1.8rem;
+}
 .samling-kort {
   display:block; text-decoration:none; color:var(--text);
-  background:var(--papper); border:1.5px solid #173a5e; padding:.7rem .7rem .9rem;
-  border-radius:4px 16px 5px 14px/14px 5px 16px 4px;
-  box-shadow:3px 4px 0 rgba(23,58,94,.35);
-  transition:transform .15s ease;
+  background:var(--panel); border:1px solid var(--hair-svag);
+  padding:.7rem .7rem .95rem;
+  transition:border-color .15s ease, background .15s ease;
 }
-.samling-kort:nth-child(odd) { transform:rotate(-.8deg); }
-.samling-kort:nth-child(even) { transform:rotate(.7deg); }
-.samling-kort:hover { transform:rotate(0) translateY(-3px); }
-.samling-kort img { width:100%; height:11rem; object-fit:cover; display:block; }
-.samling-namn { display:block; font-size:1.15rem; margin-top:.6rem; }
-.samling-antal { display:block; color:var(--muted); font-size:.92rem; }
+.samling-kort:hover { border-color:var(--neon); background:rgba(166,226,46,.04); }
+.samling-kort img {
+  width:100%; height:11rem; object-fit:cover; display:block;
+  border:1px solid var(--hair-svag);
+}
+.samling-namn {
+  display:block; margin-top:.7rem; font-family:var(--display);
+  font-size:1.25rem; font-weight:700; letter-spacing:.04em;
+  text-transform:uppercase; color:var(--bla);
+}
+.samling-antal {
+  display:block; margin-top:.15rem; color:var(--neon);
+  font-family:var(--display); font-size:.88rem;
+  letter-spacing:.16em; text-transform:uppercase;
+}
