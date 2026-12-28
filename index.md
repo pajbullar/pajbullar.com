@@ -7,9 +7,7 @@ permalink: /
 <section class="poster-intro" aria-label="Introduktion">
   <h2 class="poster-rubrik">på bänken just nu.</h2>
 
-  <p class="poster-live">Verkstaden är öppen.</p>
-
-  <p class="poster-text">Här samlar jag <strong>berättelser</strong> medan de fortfarande är <em>under arbete</em> — <strong>utkast,</strong> <strong>fragment</strong> och anteckningar, sida vid sida med det som faktiskt blev <strong>färdigt.</strong> Inget här behöver låtsas vara mer klart än det är.</p>
+  <p class="poster-text">Här på hemsidan samlar jag <strong>berättelser</strong> medan de fortfarande är <em>under arbete</em> — <strong>utkast,</strong> <strong>fragment</strong> och anteckningar, sida vid sida med det som förhoppningsvis blir <strong>färdigt.</strong></p>
 
   <p class="poster-live">så här är det organiserat:</p>
 
@@ -19,8 +17,6 @@ permalink: /
     <li><a href="{{ '/inspiration/' | relative_url }}">Inspiration &amp; referenser</a><span>sparade bilder och referensmaterial i samlingar</span></li>
     <li><a href="{{ '/fardigt/' | relative_url }}">Färdigt</a><span>det som är klart att läsa från början till slut</span></li>
   </ul>
-
-  <p class="poster-platsen">Platsen jag mina idéer bor på.</p>
 
   <p class="poster-datum"><span>senast uppdaterad:</span> <strong>26 december 2026</strong></p>
 </section>

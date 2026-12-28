@@ -625,9 +625,9 @@ h1::after { border-top:1px solid rgba(242,240,230,.4); }
   text-shadow:0 0 1px rgba(242,240,230,.4), .035em .035em 0 rgba(242,240,230,.14);
 }
 .poster-datum { line-height:1.35; }
-.poster-datum span { display:block; font-style:italic; font-size:1.05rem; opacity:.85; }
+.poster-datum span { display:block; font-style:italic; font-size:.62rem; opacity:.85; }
 .poster-datum strong {
   font-family:var(--serif); font-weight:400; color:var(--vit);
-  font-size:clamp(1.9rem,7.5vw,2.9rem); letter-spacing:.03em;
+  font-size:.78rem; letter-spacing:.03em;
   filter:url(#tryck-liten);
 }
