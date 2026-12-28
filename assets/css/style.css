@@ -525,3 +525,49 @@ footer p::before { content:"† "; }
   .verktygsrad a { font-size:1.05rem; padding:.66rem .8rem .6rem; }
   .verktygsrad a:nth-child(3) { width:64%; margin-left:34%; }
 }
+
+/* --- Styleframe: mestadels svart, inga foton, bara titelruta + vågande lådor --- */
+body { background:#000; }
+.sidhuvud { background:#000; border-bottom:none; }
+.sidhuvud-inner { max-width:52rem; padding:1.4rem 1rem 0; }
+.sidhuvud-rad { display:block; }
+.sidhuvud-text {
+  border:2px solid var(--vit); background:#000;
+  padding:1.8rem 1.5rem 1.4rem;
+  width:min(30rem, 88%);
+}
+.sidhuvud-text::after { display:none; }
+.serie-main {
+  border:none; background:#000;
+  margin-top:1.2rem; padding:1.6rem 1.25rem 2.4rem;
+}
+.serie-main::before, .serie-main::after { display:none; }
+h1::after { border-top:1px solid rgba(242,240,230,.4); }
+.flyer-intro { border:none; background:#000; padding:.2rem 0 1.4rem; }
+.flyer-rubrik { font-size:clamp(2rem,8vw,3.2rem); }
+.flyer-oppen { font-size:clamp(1.4rem,6vw,2.2rem); }
+.flyer-platsen { font-size:clamp(1.35rem,5.5vw,2rem); }
+.flyer-datum strong { font-size:clamp(1.5rem,6vw,2.3rem); }
+.bank { border:none; background:#000; padding:1.2rem 0; }
+.bank-papper { gap:.55rem; }
+.bank-papper li {
+  border:1.5px solid rgba(242,240,230,.75); background:#000;
+  transform:none;
+}
+.bank-papper li:nth-child(3) { transform:none; }
+.kommentarer { border:1.5px solid rgba(242,240,230,.75); outline:none; background:#000; }
+.samling-kort, .inspirationsvagg figure {
+  border:1.5px solid rgba(242,240,230,.75); background:#000; padding:.5rem;
+}
+.samling-kort img, figure img { border:none; outline:none; }
+.serie-fot {
+  display:block; border-top:1px solid rgba(242,240,230,.35);
+  margin-top:1rem; padding:1rem 1.25rem 2rem;
+}
+.fot-panel { border:none; background:#000; }
+.fot-text { padding:0; }
+.fot-text::after { display:none; }
+@media (max-width:40rem) {
+  .serie-main { padding:1.2rem 1rem 2rem; }
+  .sidhuvud-text { width:92%; padding:1.4rem 1.15rem 1.1rem; }
+}
