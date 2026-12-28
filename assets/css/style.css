@@ -468,3 +468,60 @@ footer p::before { content:"† "; }
   .fot-peach { display:none; }
   .sajttitel { font-size:clamp(2.3rem,11vw,3.4rem); }
 }
+
+/* --- Kategoriknappar som minimalistiska lådor i en långsam våg (Lowes skiss) --- */
+.verktygsrad {
+  --vag-tid:7s;
+  display:flex; flex-direction:column; gap:.55rem;
+  max-width:52rem; margin:0 auto;
+  padding:1.6rem calc(1rem + 22px) .4rem;
+  overflow:hidden;
+}
+.verktygsrad a {
+  display:flex; align-items:center; gap:.8rem;
+  text-align:left; min-width:0;
+  border:2px solid var(--vit); background:#000;
+  padding:.72rem 1rem .66rem;
+  color:var(--vit); font-size:1.14rem; letter-spacing:.07em;
+  animation:vag-sida var(--vag-tid) ease-in-out calc(var(--vag-tid) * -0.36 * var(--i, 0)) infinite alternate;
+  will-change:transform;
+}
+.verktygsrad a:nth-child(1) { width:66%; margin-left:16%; }
+.verktygsrad a:nth-child(2) { width:64%; margin-left:28%; }
+.verktygsrad a:nth-child(3) { width:62%; margin-left:36%; }
+.verktygsrad a:nth-child(4) { width:66%; margin-left:20%; }
+.verktygsrad a:nth-child(5) { width:58%; margin-left:6%; }
+.verktygsrad a:nth-child(6) { width:68%; margin-left:14%; }
+.verktygsrad a:hover, .verktygsrad a:focus-visible {
+  border-color:var(--neon); color:var(--neon-ljus);
+  background:rgba(166,226,46,.05);
+  animation-play-state:paused;
+}
+.verktygsrad svg {
+  flex:0 0 auto; width:1.25rem; height:1.25rem; margin:0;
+}
+@keyframes vag-sida {
+  from { transform:translateX(-16px); }
+  to   { transform:translateX(16px); }
+}
+.vag-fart {
+  max-width:52rem; margin:0 auto; padding:.55rem calc(1rem + 22px) 0;
+  display:flex; align-items:center; justify-content:flex-end; gap:.45rem;
+  font-family:var(--serif); color:var(--muted); font-size:.95rem; letter-spacing:.06em;
+}
+.vag-fart button {
+  width:1.7rem; height:1.7rem; padding:0; cursor:pointer;
+  background:#000; color:var(--vit);
+  border:1.5px solid var(--vit); border-radius:0;
+  font-family:var(--display); font-size:1.05rem; font-weight:700; line-height:1;
+}
+.vag-fart button:hover { border-color:var(--neon); color:var(--neon-ljus); }
+.vag-fart-niva { min-width:2.2em; text-align:center; color:var(--bla); }
+@media (prefers-reduced-motion: reduce) {
+  .verktygsrad a { animation:none; }
+}
+@media (max-width:40rem) {
+  .verktygsrad { padding-top:1.3rem; }
+  .verktygsrad a { font-size:1.05rem; padding:.66rem .8rem .6rem; }
+  .verktygsrad a:nth-child(3) { width:64%; margin-left:34%; }
+}
