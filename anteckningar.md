@@ -6,6 +6,8 @@ permalink: /anteckningar/
 
 Karaktärer, platser, research och idéer som hör till berättelserna.
 
+**[Inspiration & referenser]({{ '/inspiration/' | relative_url }})** — sparade bilder, stilar och stämningar att titta på igen.
+
 {% assign texter = site.posts | where: "shelf", "anteckningar" %}
 {% if texter.size > 0 %}
 <ul class="textlista">

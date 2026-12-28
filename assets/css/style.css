@@ -251,3 +251,11 @@ h1.kategorirubrik { color:var(--rosa); }
 .bank-papper li:nth-child(odd):hover  { transform:rotate(-.2deg) translateY(-2px); }
 .bank-papper li:nth-child(even):hover { transform:rotate(.2deg) translateY(-2px); }
 .bank-papper li:focus-within { outline:2px dashed #173a5e; outline-offset:3px; }
+
+/* Inspirationsvägg */
+.inspirationsvagg { display:grid; grid-template-columns:repeat(auto-fill,minmax(15rem,1fr)); gap:1.4rem; margin-top:1.6rem; }
+.inspirationsvagg figure { margin:0; }
+.inspirationsvagg figure:nth-child(odd) { transform:rotate(-.8deg); }
+.inspirationsvagg figure:nth-child(even) { transform:rotate(.7deg); }
+.inspirationsvagg img { width:100%; }
+.inspirationsvagg figcaption { font-size:.92rem; }
