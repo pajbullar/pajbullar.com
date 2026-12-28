@@ -110,8 +110,12 @@ strong { color:#fff; }
   letter-spacing:.18em; text-transform:uppercase;
 }
 .textlista { list-style:none; padding:0; }
-.textlista li { padding:.55rem 0; border-bottom:1px solid var(--hair-svag); }
-.textlista .datum { float:right; }
+.textlista li {
+  padding:.55rem 0; border-bottom:1px solid var(--hair-svag);
+  display:flex; align-items:baseline; gap:1rem;
+}
+.textlista li a { flex:1 1 auto; min-width:0; }
+.textlista .datum { flex:0 0 auto; margin-left:auto; text-align:right; white-space:nowrap; }
 .tomt { color:var(--muted); font-style:italic; }
 blockquote {
   border-left:1px solid var(--neon); margin-left:0;
