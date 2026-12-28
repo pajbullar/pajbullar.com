@@ -4,27 +4,25 @@ title: Verkstaden
 permalink: /
 ---
 
-<section class="flyer-intro" aria-label="Introduktion">
-  <h2 class="flyer-rubrik"><span class="flyer-liten">på</span> bänken <span class="flyer-liten">just</span> nu<span class="flyer-punkt">.</span></h2>
+<section class="poster-intro" aria-label="Introduktion">
+  <h2 class="poster-rubrik">på bänken just nu.</h2>
 
-  <p class="flyer-oppen">Verkstaden <span class="flyer-ar">är</span> <strong>öppen.</strong></p>
+  <p class="poster-live">Verkstaden är öppen.</p>
 
-  <p class="flyer-text">Här samlar jag <strong class="flyer-stor">berättelser</strong> medan de fortfarande är <em>under arbete</em> — <strong>utkast,</strong> <strong class="flyer-mellan">fragment</strong> och anteckningar, sida vid sida med det som faktiskt blev <strong class="flyer-stor flyer-neon">färdigt.</strong> Inget här behöver låtsas vara mer klart än det är.</p>
+  <p class="poster-text">Här samlar jag <strong>berättelser</strong> medan de fortfarande är <em>under arbete</em> — <strong>utkast,</strong> <strong>fragment</strong> och anteckningar, sida vid sida med det som faktiskt blev <strong>färdigt.</strong> Inget här behöver låtsas vara mer klart än det är.</p>
 
-  <p class="flyer-org">så här är det <strong>organiserat:</strong></p>
+  <p class="poster-live">så här är det organiserat:</p>
 
-  <ul class="flyer-hyllor">
-    <li><a href="{{ '/berattelser/' | relative_url }}">Berättelser</a><span class="flyer-kolon">:</span> längre texter och projekt, i läsordning</li>
-    <li><a href="{{ '/utkast-fragment/' | relative_url }}">Utkast &amp; fragment</a><span class="flyer-kolon">:</span> öppningar, scener och stycken som ännu inte hittat hem</li>
-    <li><a href="{{ '/inspiration/' | relative_url }}">Inspiration &amp; referenser</a><span class="flyer-kolon">:</span> sparade bilder och referensmaterial i samlingar</li>
-    <li><a href="{{ '/fardigt/' | relative_url }}">Färdigt</a><span class="flyer-kolon">:</span> det som är klart att läsa från början till slut</li>
+  <ul class="poster-hyllor">
+    <li><a href="{{ '/berattelser/' | relative_url }}">Berättelser</a><span>längre texter och projekt, i läsordning</span></li>
+    <li><a href="{{ '/utkast-fragment/' | relative_url }}">Utkast &amp; fragment</a><span>öppningar, scener och stycken som ännu inte hittat hem</span></li>
+    <li><a href="{{ '/inspiration/' | relative_url }}">Inspiration &amp; referenser</a><span>sparade bilder och referensmaterial i samlingar</span></li>
+    <li><a href="{{ '/fardigt/' | relative_url }}">Färdigt</a><span>det som är klart att läsa från början till slut</span></li>
   </ul>
 
-  <p class="flyer-platsen">Platsen <span class="flyer-liten">jag</span> mina <strong>idéer</strong> bor på.</p>
+  <p class="poster-platsen">Platsen jag mina idéer bor på.</p>
 
-  <div class="flyer-fot">
-    <p class="flyer-datum"><span class="flyer-datum-etikett">senast uppdaterad:</span> <strong>26 december 2026</strong></p>
-  </div>
+  <p class="poster-datum"><span>senast uppdaterad:</span> <strong>26 december 2026</strong></p>
 </section>
 
 <section class="bank" aria-label="Senast på bänken">
