@@ -18,7 +18,7 @@ permalink: /
     <li><a href="{{ '/fardigt/' | relative_url }}">Färdigt</a><span>det som är klart att läsa från början till slut</span></li>
   </ul>
 
-  <p class="poster-datum"><span>senast uppdaterad:</span> <strong>26 december 2026</strong></p>
+  <p class="poster-datum"><span>senast uppdaterad:</span> <strong>28 december 2026</strong></p>
 </section>
 
 <section class="bank" aria-label="Senast på bänken">
