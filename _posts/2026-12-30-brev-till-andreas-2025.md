@@ -9,8 +9,6 @@ I maj 2025 skrev jag ett kärleksbrev. Min psykolog grät när jag läste upp de
 
 Jag minns inte vårt nästan 3-åriga till-och-från-förhållande, bara fragment. Jag tror det betyder att vårt förhållande inte var så bra som vi trodde att det var. Kanske var det inget förhållande - ett förhållande brukar kräva åtminstone två separara personer, och jag har aldrig varit särskilt bra på att vara min egen person. Jag undrar om jag någonsin kan lära mig det; att vara en egen person. Jag läser brevet igen och finner inga svar. Jag vet inte vad jag hoppas på att finna i det. Kärlek kanske? Från vem då? Mig själv troligtvis.
 
-Jag ville verkligen älska Andreas men det gick inte. Han förtjänade verkligen någon som gjorde det. Jag tror personen jag letade mest efter i honom var jag själv. Vilken hemsk sak att erkänna. Som jag saknar honom. Det finns nog fortfarande ingen jag hellre vill vara med.
-
 ![Sida 1 av det handskrivna brevet till Andreas, daterat 25 maj 2025 i Sollentuna, med små teckningar av människor och hjärtan.]({{ '/assets/images/brev-till-andreas/sida-1.jpg' | relative_url }})
 
 ![Sida 2 av brevet, med en teckning av en hjärna och färgglada figurer i virvlar.]({{ '/assets/images/brev-till-andreas/sida-2.jpg' | relative_url }})
