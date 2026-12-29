@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Brev till Andreas 2025"
-date: 2026-12-30
+date: 2026-12-30 00:30:00 +0100
 shelf: berattelser
 ---
 
