@@ -671,3 +671,12 @@ h1::after { border-top:1px solid rgba(242,240,230,.4); }
 .tribal-botten { transform:scaleY(-1); }
 .sajttitel { font-size:clamp(3rem,13vw,5.4rem); }
 .tagline { font-size:.95rem; letter-spacing:.1em; max-width:none; line-height:1.5; margin:.7rem 0 .9rem; }
+
+/* Titelrutan tillbaka till vänsterplacering, tunnare snirkligare ornament */
+.sidhuvud-text {
+  width:min(25rem, 72%);
+  padding:.2rem .6rem;
+  text-align:left;
+}
+.sajttitel { font-size:clamp(2.6rem,11vw,4.6rem); }
+.tagline { font-size:.9rem; }
