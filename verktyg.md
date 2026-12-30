@@ -4,9 +4,7 @@ title: Verktyg
 permalink: /verktyg/
 ---
 
-Här samlar jag texter, projekt och idéer som jag vill dela med mig av eller helt enkelt bara komma ihåg. Läs och kommentera gärna.
-
-Verktyg att använda direkt på sidan:
+Här samlar jag verktyg som går att använda direkt på sidan.
 
 {% assign texter = site.posts | where: "shelf", "verktyg" %}
 {% if texter.size > 0 %}
