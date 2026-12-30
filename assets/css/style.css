@@ -659,3 +659,15 @@ h1::after { border-top:1px solid rgba(242,240,230,.4); }
 .runor-note table { border-collapse:collapse; margin:.5rem 0; }
 .runor-note td { padding:.2rem .9rem .2rem 0; }
 .runor-note .bigrune { font-size:1.35rem; }
+
+/* --- Titelrutan: tribal-ornament i vitt, större titel och slogan --- */
+.sidhuvud-text {
+  border:none; background:#000;
+  width:min(32rem, 92%);
+  padding:.4rem 1.2rem .4rem;
+  text-align:center;
+}
+.tribal-ram { display:block; width:100%; height:auto; fill:var(--vit); }
+.tribal-botten { transform:scaleY(-1); }
+.sajttitel { font-size:clamp(3rem,13vw,5.4rem); }
+.tagline { font-size:.95rem; letter-spacing:.1em; max-width:none; line-height:1.5; margin:.7rem 0 .9rem; }
