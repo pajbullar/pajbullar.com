@@ -1,7 +1,9 @@
 ---
 layout: default
-title: Om verkstaden
+title: Verktyg
 permalink: /om-verkstaden/
 ---
 
-Här samlar jag texter, projekt och idéer som jag vill dela med mig av eller helt enkelt bara komma ihåg. Läs och kommentera gärna.
+Den här hyllan heter numera [Verktyg]({{ '/verktyg/' | relative_url }}).
+
+<meta http-equiv="refresh" content="2; url={{ '/verktyg/' | relative_url }}">

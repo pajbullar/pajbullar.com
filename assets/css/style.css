@@ -631,3 +631,31 @@ h1::after { border-top:1px solid rgba(242,240,230,.4); }
   font-size:.78rem; letter-spacing:.03em;
   filter:url(#tryck-liten);
 }
+
+/* --- Runverktyget --- */
+.runor-verktyg { margin:1.5rem 0; }
+.runor-small { opacity:.82; font-size:.92rem; }
+.runor-btn {
+  border:2px solid var(--vit); background:transparent; color:var(--vit);
+  border-radius:.6rem; padding:.45rem .9rem; margin:.25rem .35rem .25rem 0;
+  font:inherit; cursor:pointer;
+}
+.runor-btn.on { background:var(--vit); color:#000; }
+.runor-verktyg input[type="text"] {
+  width:100%; box-sizing:border-box; padding:.7rem .9rem; margin:.4rem 0 1rem;
+  border:2px solid var(--vit); border-radius:.6rem; background:#000; color:var(--vit);
+  font:inherit; font-size:1.1rem;
+}
+.runor-card {
+  border:2px solid var(--vit); border-radius:.8rem;
+  padding:1rem 1.1rem; margin:1rem 0;
+}
+.runor-card h3 { margin:0 0 .2rem; }
+.runor-runes { font-size:2rem; letter-spacing:.18em; line-height:1.35; word-break:break-all; margin:.5rem 0; }
+.runor-note {
+  border-left:3px solid #e01b1b; padding:.6rem .9rem; margin:1rem 0;
+  font-size:.95rem;
+}
+.runor-note table { border-collapse:collapse; margin:.5rem 0; }
+.runor-note td { padding:.2rem .9rem .2rem 0; }
+.runor-note .bigrune { font-size:1.35rem; }

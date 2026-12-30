@@ -16,9 +16,10 @@ permalink: /
     <li><a href="{{ '/utkast-fragment/' | relative_url }}">Utkast &amp; fragment</a><span>öppningar, scener och stycken som ännu inte hittat hem</span></li>
     <li><a href="{{ '/inspiration/' | relative_url }}">Inspiration &amp; referenser</a><span>sparade bilder och referensmaterial i samlingar</span></li>
     <li><a href="{{ '/fardigt/' | relative_url }}">Färdigt</a><span>det som är klart att läsa från början till slut</span></li>
+    <li><a href="{{ '/verktyg/' | relative_url }}">Verktyg</a><span>små verktyg att använda direkt på sidan</span></li>
   </ul>
 
-  <p class="poster-datum"><span>senast uppdaterad:</span> <strong>30 december 2026</strong></p>
+  <p class="poster-datum"><span>senast uppdaterad:</span> <strong>31 december 2026</strong></p>
 </section>
 
 <section class="bank" aria-label="Senast på bänken">
@@ -35,6 +36,7 @@ permalink: /
             {% when 'utkast-fragment' %}<span class="hylla-etikett">Utkast &amp; fragment</span>
             {% when 'anteckningar' %}<span class="hylla-etikett">Anteckningar</span>
             {% when 'fardigt' %}<span class="hylla-etikett">Färdigt</span>
+            {% when 'verktyg' %}<span class="hylla-etikett">Verktyg</span>
           {% endcase %}
           <span>{{ text.date | date: "%Y-%m-%d" }}</span>
         </div>
