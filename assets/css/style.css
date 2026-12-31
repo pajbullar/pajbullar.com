@@ -698,3 +698,6 @@ h1::after { border-top:1px solid rgba(242,240,230,.4); }
 .horn-tr { top:-.55rem; right:-.55rem; transform:scaleX(-1); }
 .horn-bl { bottom:-.55rem; left:-.55rem; transform:scaleY(-1); }
 .horn-br { bottom:-.55rem; right:-.55rem; transform:scale(-1,-1); }
+
+.horn { width:2.8rem; height:2.8rem; }
+.sidhuvud-rad .orm { display:none; }
