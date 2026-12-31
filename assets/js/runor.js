@@ -101,6 +101,9 @@
     Array.prototype.forEach.call(document.querySelectorAll("[data-sep]"), function (b) {
       b.onclick = function () { chosenSep = b.getAttribute("data-sep"); render(); };
     });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-runor-lang]"), function (d) {
+      d.hidden = d.getAttribute("data-runor-lang") !== lang;
+    });
     var v = el("runor-inp").value || "";
     var useDotted = el("runor-dotted").checked;
     el("runor-out").innerHTML = periods.map(function (p) {
