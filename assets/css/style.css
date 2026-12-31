@@ -685,3 +685,16 @@ h1::after { border-top:1px solid rgba(242,240,230,.4); }
 .manet-ram { display:block; width:100%; height:auto; }
 .sidhuvud-text { padding:0; overflow:hidden; }
 .sidhuvud-text .sajttitel, .sidhuvud-text .tagline { padding-left:.9rem; padding-right:.9rem; }
+
+/* Titelrutan: enkel vit ram med snirkliga hörn */
+.sidhuvud-text {
+  border:2px solid var(--vit);
+  padding:1.5rem 1.3rem 1.2rem;
+  position:relative; overflow:visible;
+}
+.sidhuvud-text .sajttitel, .sidhuvud-text .tagline { padding-left:0; padding-right:0; }
+.horn { position:absolute; width:4.2rem; height:4.2rem; pointer-events:none; }
+.horn-tl { top:-.55rem; left:-.55rem; }
+.horn-tr { top:-.55rem; right:-.55rem; transform:scaleX(-1); }
+.horn-bl { bottom:-.55rem; left:-.55rem; transform:scaleY(-1); }
+.horn-br { bottom:-.55rem; right:-.55rem; transform:scale(-1,-1); }
