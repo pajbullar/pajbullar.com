@@ -64,7 +64,7 @@
       <button type="button" id="vag-snabbare" aria-label="Snabbare våg">+</button>
     </div>
   </header>
-  <main class="serie-main">
+  <main class="serie-main" id="innehall">
     {% if page.title %}{% if page.url == "/" %}<h1 class="kategorirubrik verkstaden-vag" aria-label="Välkommen"><svg viewBox="0 0 640 96" aria-hidden="true"><defs><path id="verkstadsvag" d="M2 66 C90 30 170 28 260 52 S430 88 520 58 S610 34 638 48"/></defs><text><textPath href="#verkstadsvag" textLength="632" lengthAdjust="spacingAndGlyphs">Välkommen</textPath></text></svg></h1>{% else %}<h1{% unless page.shelf %} class="kategorirubrik"{% endunless %}>{{ page.title }}</h1>{% endif %}{% endif %}
     {{ content }}
   </main>
@@ -94,6 +94,12 @@
       steg = Math.max(0, steg - 1); visa();
     });
     visa();
+  })();
+  /* Projekt och kategorier: landa nedanför menyn, vid innehållet */
+  (function () {
+    if (location.pathname === '/' || location.hash) return;
+    var main = document.getElementById('innehall');
+    if (main) window.scrollTo(0, main.getBoundingClientRect().top + window.pageYOffset);
   })();
   </script>
 </body>
