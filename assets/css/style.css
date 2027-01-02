@@ -726,3 +726,67 @@ h1::after { border-top:1px solid rgba(242,240,230,.4); }
 .vd-mini .vd-face { font-size:1.3rem; }
 .vd-mini .vd-name { font-size:.75rem; }
 .vd-mini .vd-job, .vd-mini .vd-trait { display:none; }
+
+/* --- Lördagstema: 90-tal / Memphis, efter Lowes referensbild.
+   Samma struktur, bara skinnet: cyan botten, rosa/gult/lila former,
+   svarta hårda skuggor, fet grotesk. Aktiveras av script i default.html. --- */
+body.lordag {
+  --bg:#00b7eb; --panel:#ff8fd6; --panel-2:#ffe93c;
+  --text:#111; --muted:#222;
+  --neon:#ff2e88; --neon-ljus:#ff2e88;
+  --bla:#7b2ff7; --bla-mork:#111;
+  --hair:#111; --hair-svag:#111;
+  --fraktur:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --serif:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --vit:#111; --rod:#ff2e88;
+  color-scheme:light;
+  background:
+    radial-gradient(circle at 88% 6%, #ff2e88 0 4.2rem, #111 4.2rem 4.45rem, transparent 4.5rem),
+    radial-gradient(circle at 6% 22%, #ffe93c 0 1.6rem, #111 1.6rem 1.8rem, transparent 1.85rem),
+    radial-gradient(circle at 94% 58%, #7b2ff7 0 2.6rem, #111 2.6rem 2.82rem, transparent 2.87rem),
+    radial-gradient(circle at 10% 82%, #fff 0 1.9rem, #111 1.9rem 2.1rem, transparent 2.15rem),
+    repeating-linear-gradient(45deg, transparent 0 2.2rem, rgba(255,233,60,.55) 2.2rem 2.55rem, transparent 2.55rem 4.6rem),
+    #00b7eb;
+  background-attachment:fixed;
+  font-weight:600;
+}
+body.lordag ::selection { background:#ffe93c; color:#111; }
+body.lordag .sidhuvud { background:transparent; border-bottom:4px solid #111; }
+body.lordag .sajttitel { font-weight:900; letter-spacing:-.03em; text-transform:uppercase; }
+body.lordag .sajttitel a { color:#111; text-shadow:4px 4px 0 #ff8fd6; }
+body.lordag .sidhuvud-text { background:#ffe93c; border:3px solid #111 !important; box-shadow:8px 8px 0 #111; }
+body.lordag .sidhuvud-text .horn { display:none; }
+body.lordag .slogan { color:#111 !important; font-weight:800; }
+body.lordag .kategoribox {
+  background:#ff8fd6 !important; border:3px solid #111 !important;
+  box-shadow:7px 7px 0 #111; color:#111 !important; font-weight:900;
+  text-transform:uppercase; letter-spacing:.02em;
+}
+body.lordag .kategoribox:nth-child(2n) { background:#ffe93c !important; }
+body.lordag .kategoribox:nth-child(3n) { background:#7b2ff7 !important; color:#fff !important; }
+body.lordag .kategoribox svg { stroke:#111; }
+body.lordag .kategoribox:nth-child(3n) svg { stroke:#fff; }
+body.lordag h1, body.lordag h2, body.lordag h3 {
+  font-family:var(--display); font-weight:900; text-transform:uppercase;
+  letter-spacing:-.02em; color:#111; filter:none !important;
+}
+body.lordag h1 { text-shadow:4px 4px 0 #ffe93c; }
+body.lordag .valkommen-ord, body.lordag .valkommen-ord text { fill:#ff2e88 !important; }
+body.lordag a { color:#111; font-weight:800; }
+body.lordag main, body.lordag footer { color:#111; }
+body.lordag .bankkort, body.lordag .vd-card, body.lordag .runor-kort,
+body.lordag .inspiration-kort, body.lordag figure {
+  background:#fff !important; border:3px solid #111 !important;
+  box-shadow:7px 7px 0 #111; color:#111 !important;
+}
+body.lordag .vd-card.down { background:#ff8fd6 !important; }
+body.lordag button, body.lordag .runor-btn {
+  background:#ffe93c !important; color:#111 !important; border:3px solid #111 !important;
+  box-shadow:4px 4px 0 #111; font-weight:900; text-transform:uppercase;
+}
+body.lordag button.on, body.lordag .runor-btn.on { background:#ff2e88 !important; color:#fff !important; }
+body.lordag input, body.lordag textarea, body.lordag select {
+  background:#fff !important; color:#111 !important; border:3px solid #111 !important;
+}
+body.lordag footer { border-top:4px solid #111 !important; font-weight:900; text-transform:uppercase; }
+body.lordag .vagfart { color:#111; font-weight:800; }
