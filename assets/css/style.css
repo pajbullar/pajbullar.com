@@ -722,3 +722,7 @@ h1::after { border-top:1px solid rgba(242,240,230,.4); }
 @media (max-width:40rem) { .vd-grid { grid-template-columns:repeat(3,1fr); } }
 .vd-job { font-size:.85rem; font-weight:700; margin:.15rem 0; }
 .vd-trait { font-size:.8rem; line-height:1.35; }
+.vd-mini { grid-template-columns:repeat(6,1fr); }
+.vd-mini .vd-face { font-size:1.3rem; }
+.vd-mini .vd-name { font-size:.75rem; }
+.vd-mini .vd-job, .vd-mini .vd-trait { display:none; }
