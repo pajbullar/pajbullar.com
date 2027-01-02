@@ -1,11 +1,29 @@
 (function () {
   var people = [
-    ["Alma","👩‍🦰","rött hår"],["Björn","🧔","skägg"],["Cleo","👩🏾","lockigt hår"],["David","👨‍🦲","flint"],
-    ["Elsa","👵","grått hår"],["Felix","👱‍♂️","blont hår"],["Greta","👩‍🦱","lockigt hår"],["Hugo","🧑‍🦰","rött hår"],
-    ["Ida","👧","flätor"],["Jonas","👨","mörkt hår"],["Klara","👱‍♀️","blont hår"],["Leo","🧑🏽","mörkt hår"],
-    ["Maja","👩","brunt hår"],["Nils","👴","grått hår"],["Olivia","👩🏽","brunt hår"],["Pelle","👦","keps"],
-    ["Rosa","👩‍🦳","vitt hår"],["Sam","🧑","glasögon"],["Tina","👩‍🎤","färgat hår"],["Ulf","🧔‍♂️","skägg"],
-    ["Vera","👱‍♀️","glasögon"],["Wilma","👩🏻","svart hår"],["Yusuf","🧔🏽","skägg"],["Åsa","👩‍🦰","glasögon"]
+    ["Alma","👩‍🦰","Svetsare","Rött hår, gröna ögon. Gillar musik och att laga saker."],
+    ["Björn","🧔","Mäklare","Skägg, blå ögon. Gillar hus och kaffe."],
+    ["Cleo","👩🏾","Lärare","Lockigt hår, bruna ögon. Gillar böcker och dans."],
+    ["David","👨‍🦲","Kock","Flint, bruna ögon. Gillar mat och fotboll."],
+    ["Elsa","👵","Bibliotekarie","Grått hår, glasögon. Gillar böcker och te."],
+    ["Felix","👱‍♂️","Personlig assistent","Blont hår, blå ögon. Gillar promenader och musik."],
+    ["Greta","👩‍🦱","Sjuksköterska","Lockigt hår, gröna ögon. Gillar att hjälpa människor."],
+    ["Hugo","🧑‍🦰","Elektriker","Rött hår, fräknar. Gillar teknik och spel."],
+    ["Ida","👧","Student","Flätor, bruna ögon. Gillar tiktok och vänner."],
+    ["Jonas","👨","Revisor","Mörkt hår, glasögon. Gillar siffror och lugn musik."],
+    ["Klara","👱‍♀️","Frisör","Blont hår, blå ögon. Gillar smink och mode."],
+    ["Leo","🧑🏽","Busschaufför","Mörkt hår, bruna ögon. Gillar att köra och resa."],
+    ["Maja","👩","Svetsare","Brunt hår, gröna ögon. Gillar metall och rockmusik."],
+    ["Nils","👴","Pensionär","Grått hår, skägg. Gillar trädgården och nyheter."],
+    ["Olivia","👩🏽","Mäklare","Brunt hår, bruna ögon. Gillar hus och smink."],
+    ["Pelle","👦","Student","Keps, blå ögon. Gillar fotboll och spel."],
+    ["Rosa","👩‍🦳","Bagare","Vitt hår, glasögon. Gillar att baka och musik."],
+    ["Sam","🧑","Programmerare","Glasögon, mörkt hår. Gillar datorer och kaffe."],
+    ["Tina","👩‍🎤","Musiker","Färgat hår, smink. Gillar musik och tiktok."],
+    ["Ulf","🧔‍♂️","Snickare","Skägg, blå ögon. Gillar trä och att bygga."],
+    ["Vera","👱‍♀️","Revisor","Blont hår, glasögon. Gillar siffror och te."],
+    ["Wilma","👩🏻","Personlig assistent","Svart hår, bruna ögon. Gillar människor och promenader."],
+    ["Yusuf","🧔🏽","Läkare","Skägg, bruna ögon. Gillar att hjälpa människor och fotboll."],
+    ["Zahra","🧕","Revisor","Lila slöja, bruna ögon. Gillar smink, tiktok, musik."]
   ];
   var mode = "secret", secret = null, down = {}, conn = null, peer = null, ready = false, oppReady = false, over = false;
   function el(id) { return document.getElementById(id); }
@@ -18,7 +36,8 @@
     });
     el("vd-board").innerHTML = people.map(function (p, i) {
       return "<div class='vd-card" + (down[i] ? " down" : "") + "' data-i='" + i + "'><div class='vd-face'>" + p[1] +
-        "</div><div class='vd-name'>" + p[0] + "</div><div class='vd-trait'>" + p[2] + "</div></div>";
+        "</div><div class='vd-name'>" + p[0] + "</div><div class='vd-job'>Yrke: " + p[2] +
+        "</div><div class='vd-trait'>" + p[3] + "</div></div>";
     }).join("");
     Array.prototype.forEach.call(document.querySelectorAll(".vd-card"), function (c) {
       c.onclick = function () {

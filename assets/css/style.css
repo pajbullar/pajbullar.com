@@ -720,3 +720,5 @@ h1::after { border-top:1px solid rgba(242,240,230,.4); }
 .vd-trait { font-size:.78rem; opacity:.82; }
 #vd-log p { margin:.35rem 0; }
 @media (max-width:40rem) { .vd-grid { grid-template-columns:repeat(3,1fr); } }
+.vd-job { font-size:.85rem; font-weight:700; margin:.15rem 0; }
+.vd-trait { font-size:.8rem; line-height:1.35; }
