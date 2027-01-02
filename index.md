@@ -19,7 +19,7 @@ permalink: /
     <li><a href="{{ '/verktyg/' | relative_url }}">Verktyg</a><span>små verktyg att använda direkt på sidan</span></li>
   </ul>
 
-  <p class="poster-datum"><span>senast uppdaterad:</span> <strong>31 december 2026</strong></p>
+  <p class="poster-datum"><span>senast uppdaterad:</span> <strong>2 januari 2027</strong></p>
 </section>
 
 <section class="bank" aria-label="Senast på bänken">

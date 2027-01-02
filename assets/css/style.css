@@ -701,3 +701,22 @@ h1::after { border-top:1px solid rgba(242,240,230,.4); }
 
 .horn { width:2.8rem; height:2.8rem; }
 .sidhuvud-rad .orm { display:none; }
+
+/* --- Vem där? --- */
+.vd-spel input[type="text"] {
+  width:100%; box-sizing:border-box; padding:.7rem .9rem; margin:.4rem 0 .8rem;
+  border:2px solid var(--vit); border-radius:.6rem; background:#000; color:var(--vit);
+  font:inherit;
+}
+.vd-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:.5rem; margin:1rem 0; }
+.vd-card {
+  border:2px solid var(--vit); border-radius:.7rem; padding:.7rem .2rem;
+  text-align:center; cursor:pointer; background:#000;
+  transition:opacity .25s, transform .25s;
+}
+.vd-card.down { opacity:.22; transform:rotateX(55deg); }
+.vd-face { font-size:2.1rem; line-height:1.2; }
+.vd-name { font-weight:700; }
+.vd-trait { font-size:.78rem; opacity:.82; }
+#vd-log p { margin:.35rem 0; }
+@media (max-width:40rem) { .vd-grid { grid-template-columns:repeat(3,1fr); } }
